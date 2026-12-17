@@ -1,6 +1,6 @@
 M3U Collector Processing Report
 Country: Mikhoul
-Generated: 2026-12-17 01:08:43
+Generated: 2026-12-17 23:08:37
 ============================================================
 
 PROCESSING STATISTICS
@@ -10,10 +10,10 @@ Total Channels Found: 1183
 Parsing Errors: 0
 Urls Validated: 949
 Active Urls: 737
-Geo Blocked Urls: 121
-Validation Time: 167.76970958709717
-Inactive By Error: {'http_404': 130, 'http_400': 8, 'invalid_content': 16, 'inactive': 44, 'http_502': 1, 'http_503': 8, 'http_504': 4, 'http_500': 1}
-Total Processing Time: 173.58708906173706
+Geo Blocked Urls: 109
+Validation Time: 161.80948567390442
+Inactive By Error: {'http_404': 130, 'http_400': 8, 'inactive': 44, 'invalid_content': 16, 'http_502': 1, 'http_503': 8, 'http_504': 4, 'http_500': 1}
+Total Processing Time: 169.10615301132202
 Final Channel Count: 737
 Source Urls Processed: 8
 Total Skipped Urls: 107
@@ -81,25 +81,25 @@ True Crime: 2 channels
 Drama TV: 2 channels
 Hit TV, True Crime: 2 channels
 Educatif: 1 channels
-Réréalité: 1 channels
 Comedie: 1 channels
 Film: 1 channels
-Affaires Publiques: 1 channels
-Thématique: 1 channels
+Réréalité: 1 channels
 Cuisine: 1 channels
+Thématique: 1 channels
+Affaires Publiques: 1 channels
 Quebec TV: 1 channels
 Sport: 1 channels
 Etrangère: 1 channels
 Education;Kids: 1 channels
 Legislative: 1 channels
 Animation;Kids: 1 channels
-Comedy;Movies: 1 channels
 Auto: 1 channels
 Classic;Movies: 1 channels
 Documentary;Series: 1 channels
 Outdoor;Sports: 1 channels
-Weather: 1 channels
+Comedy;Movies: 1 channels
 Comedy;Series: 1 channels
+Weather: 1 channels
 Shop: 1 channels
 Relax: 1 channels
 Hit TV: 1 channels
