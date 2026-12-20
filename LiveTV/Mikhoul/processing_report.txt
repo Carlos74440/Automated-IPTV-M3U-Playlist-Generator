@@ -1,29 +1,30 @@
 M3U Collector Processing Report
 Country: Mikhoul
-Generated: 2026-12-19 22:36:10
+Generated: 2026-12-20 22:54:54
 ============================================================
 
 PROCESSING STATISTICS
 -------------------------
 Total Lines Processed: 3032
-Total Channels Found: 1187
+Total Channels Found: 1220
 Parsing Errors: 0
-Urls Validated: 952
-Active Urls: 721
-Geo Blocked Urls: 99
-Validation Time: 158.38132452964783
-Inactive By Error: {'http_404': 129, 'http_400': 8, 'inactive': 42, 'invalid_content': 17, 'http_503': 8, 'http_502': 1, 'http_504': 4, 'http_500': 1, 'http_429': 21}
-Total Processing Time: 163.37189936637878
-Final Channel Count: 721
+Urls Validated: 986
+Active Urls: 775
+Geo Blocked Urls: 136
+Validation Time: 169.07966113090515
+Inactive By Error: {'http_404': 129, 'http_400': 8, 'inactive': 44, 'invalid_content': 16, 'http_502': 1, 'http_503': 8, 'http_504': 4, 'http_500': 1}
+Total Processing Time: 174.85122179985046
+Final Channel Count: 775
 Source Urls Processed: 8
-Total Skipped Urls: 107
+Total Skipped Urls: 110
 
 CHANNEL DISTRIBUTION
 --------------------
 Uncategorized: 111 channels
 Music: 53 channels
 Cinéma: 49 channels
-Sports: 43 channels
+Sports: 44 channels
+General: 39 channels
 Généraliste: 30 channels
 Divertissement: 25 channels
 Kids: 24 channels
@@ -37,11 +38,11 @@ TNT: 14 channels
 Documentaires: 12 channels
 Animation: 12 channels
 Sport Multiplex: 11 channels
-General: 11 channels
 Jeunesse: 10 channels
 Régionale: 10 channels
 À Binge-Watch: 10 channels
 Kids & Family: 10 channels
+Documentary: 9 channels
 Classic TV: 9 channels
 Séries et Divertissements: 8 channels
 Crime: 8 channels
@@ -50,33 +51,36 @@ Lifestyle: 8 channels
 Animation;Comedy: 7 channels
 Séries Policières: 7 channels
 Crime & Mystère: 7 channels
+Nature & Travel: 7 channels
 Movies;Series: 6 channels
 Comedy: 6 channels
 Classic: 6 channels
+Daytime TV: 6 channels
 Voyages et Gastronomie: 5 channels
-Documentary: 5 channels
 TV Réalité: 5 channels
 Documentaire: 5 channels
 Informations Françaises: 4 channels
 Anime: 4 channels
-Outdoor: 4 channels
 Sports & Auto: 4 channels
 Comédie: 4 channels
 Communautaire: 3 channels
 Sport Thématique: 3 channels
+Style de vie/Pratique: 3 channels
 Télé réalité: 3 channels
+Classic;Movies: 3 channels
 Nouveau sur Pluto TV: 3 channels
 Sci-Fi & Action: 3 channels
 Reality: 3 channels
+History & Science: 3 channels
 Découverte: 2 channels
-Style de vie/Pratique: 2 channels
 Locale: 2 channels
 Classic;Comedy: 2 channels
-Classic;Movies: 2 channels
+Outdoor: 2 channels
 General;Public: 2 channels
 Anime & Gaming, Kids & Family: 2 channels
 True Crime: 2 channels
-Daytime TV: 2 channels
+Drama TV: 2 channels
+Hit TV, True Crime: 2 channels
 Educatif: 1 channels
 Réréalité: 1 channels
 Comedie: 1 channels
@@ -87,30 +91,32 @@ Thématique: 1 channels
 Quebec TV: 1 channels
 Sport: 1 channels
 Etrangère: 1 channels
-Legislative: 1 channels
 Education;Kids: 1 channels
 Animation;Kids: 1 channels
+Legislative: 1 channels
 Auto: 1 channels
 Comedy;Movies: 1 channels
 Documentary;Series: 1 channels
 Outdoor;Sports: 1 channels
 Comedy;Series: 1 channels
+Relax: 1 channels
 Weather: 1 channels
 Shop: 1 channels
-Relax: 1 channels
 Hit TV: 1 channels
+Hit TV, Game Shows: 1 channels
+Drama TV, Movies: 1 channels
+International: 1 channels
 
 VALIDATION FAILURE BREAKDOWN
 ----------------------------
 HTTP 400 Errors: 8 channels
 HTTP 404 Errors: 129 channels
-HTTP 429 Errors: 21 channels
 HTTP 500 Errors: 1 channels
 HTTP 502 Errors: 1 channels
 HTTP 503 Errors: 8 channels
 HTTP 504 Errors: 4 channels
-Inactive: 42 channels
-Invalid Content: 17 channels
+Inactive: 44 channels
+Invalid Content: 16 channels
 
 SKIPPED URLS (Invalid, Non-HTTP, or Duplicate)
 ---------------------------------------------
@@ -217,10 +223,13 @@ URL: plugin://plugin.infologique.TVAgo/?url=ref%3Atva_6309386882112&sourceUrl=re
 URL: plugin://plugin.video.youtube/play/?video_id=biCCb0EB3g4 (Reason: Invalid/Non-HTTP)
 URL: plugin://plugin.video.youtube/play/?video_id=WHhzK7k22q0 (Reason: Invalid/Non-HTTP)
 
---- From Source: https://iptv-org.github.io/iptv/countries/ca.m3u (3 skipped) ---
+--- From Source: https://iptv-org.github.io/iptv/countries/ca.m3u (6 skipped) ---
+URL: https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master5.m3u8 (Reason: Duplicate)
 URL: https://d7z3qjdsxbwoq.cloudfront.net/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/.m3u8 (Reason: Duplicate)
 URL: https://rcavlive.akamaized.net/hls/live/704026/canrdi/master.m3u8 (Reason: Duplicate)
 URL: https://tvalive.akamaized.net/hls/live/2014213/tvan01/tvan01.m3u8 (Reason: Duplicate)
+URL: https://hls.savoir.media/live/stream.m3u8 (Reason: Duplicate)
+URL: https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8 (Reason: Duplicate)
 
 --- From Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/fr_rakuten.m3u (3 skipped) ---
 URL: https://amg02393-awpg-amg02393c2-rakuten-uk-2464.playouts.now.amagi.tv/playlist/amg02393-awpg-lemeilleurdarthur-rakutenuk/playlist.m3u8 (Reason: Duplicate)
