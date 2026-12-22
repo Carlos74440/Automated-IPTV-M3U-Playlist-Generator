@@ -1,42 +1,42 @@
 M3U Collector Processing Report
 Country: Mikhoul
-Generated: 2026-12-20 22:54:54
+Generated: 2026-12-22 01:55:42
 ============================================================
 
 PROCESSING STATISTICS
 -------------------------
-Total Lines Processed: 3032
-Total Channels Found: 1220
+Total Lines Processed: 3038
+Total Channels Found: 1222
 Parsing Errors: 0
-Urls Validated: 986
-Active Urls: 775
-Geo Blocked Urls: 136
-Validation Time: 169.07966113090515
-Inactive By Error: {'http_404': 129, 'http_400': 8, 'inactive': 44, 'invalid_content': 16, 'http_502': 1, 'http_503': 8, 'http_504': 4, 'http_500': 1}
-Total Processing Time: 174.85122179985046
-Final Channel Count: 775
+Urls Validated: 988
+Active Urls: 740
+Geo Blocked Urls: 135
+Validation Time: 167.164457321167
+Inactive By Error: {'http_404': 129, 'http_400': 8, 'inactive': 44, 'invalid_content': 16, 'http_502': 1, 'http_503': 8, 'http_504': 4, 'http_500': 1, 'http_429': 37}
+Total Processing Time: 172.98182249069214
+Final Channel Count: 740
 Source Urls Processed: 8
 Total Skipped Urls: 110
 
 CHANNEL DISTRIBUTION
 --------------------
 Uncategorized: 111 channels
-Music: 53 channels
 Cinéma: 49 channels
-Sports: 44 channels
+Sports: 45 channels
 General: 39 channels
+Music: 34 channels
 Généraliste: 30 channels
 Divertissement: 25 channels
 Kids: 24 channels
 Series: 21 channels
 Actualités: 20 channels
-News: 20 channels
 Séries TV: 19 channels
 Musique: 15 channels
 TNT: 14 channels
 100% Français: 13 channels
 Documentaires: 12 channels
 Animation: 12 channels
+News: 12 channels
 Sport Multiplex: 11 channels
 Jeunesse: 10 channels
 Régionale: 10 channels
@@ -46,14 +46,12 @@ Documentary: 9 channels
 Classic TV: 9 channels
 Séries et Divertissements: 8 channels
 Crime: 8 channels
-Movies: 8 channels
-Lifestyle: 8 channels
 Animation;Comedy: 7 channels
 Séries Policières: 7 channels
 Crime & Mystère: 7 channels
 Nature & Travel: 7 channels
+Movies: 6 channels
 Movies;Series: 6 channels
-Comedy: 6 channels
 Classic: 6 channels
 Daytime TV: 6 channels
 Voyages et Gastronomie: 5 channels
@@ -61,12 +59,14 @@ TV Réalité: 5 channels
 Documentaire: 5 channels
 Informations Françaises: 4 channels
 Anime: 4 channels
+Comedy: 4 channels
 Sports & Auto: 4 channels
 Comédie: 4 channels
 Communautaire: 3 channels
 Sport Thématique: 3 channels
 Style de vie/Pratique: 3 channels
 Télé réalité: 3 channels
+Lifestyle: 3 channels
 Classic;Movies: 3 channels
 Nouveau sur Pluto TV: 3 channels
 Sci-Fi & Action: 3 channels
@@ -86,8 +86,8 @@ Réréalité: 1 channels
 Comedie: 1 channels
 Film: 1 channels
 Affaires Publiques: 1 channels
-Cuisine: 1 channels
 Thématique: 1 channels
+Cuisine: 1 channels
 Quebec TV: 1 channels
 Sport: 1 channels
 Etrangère: 1 channels
@@ -98,10 +98,10 @@ Auto: 1 channels
 Comedy;Movies: 1 channels
 Documentary;Series: 1 channels
 Outdoor;Sports: 1 channels
-Comedy;Series: 1 channels
-Relax: 1 channels
-Weather: 1 channels
 Shop: 1 channels
+Relax: 1 channels
+Comedy;Series: 1 channels
+Weather: 1 channels
 Hit TV: 1 channels
 Hit TV, Game Shows: 1 channels
 Drama TV, Movies: 1 channels
@@ -111,6 +111,7 @@ VALIDATION FAILURE BREAKDOWN
 ----------------------------
 HTTP 400 Errors: 8 channels
 HTTP 404 Errors: 129 channels
+HTTP 429 Errors: 37 channels
 HTTP 500 Errors: 1 channels
 HTTP 502 Errors: 1 channels
 HTTP 503 Errors: 8 channels
