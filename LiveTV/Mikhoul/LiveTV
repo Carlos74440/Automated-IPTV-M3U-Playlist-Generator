@@ -1,32 +1,5 @@
 [
   {
-    "name": "LCN (Audio) [Geo-blocked]",
-    "type": "Actualités",
-    "url": "https://tvalive.akamaized.net/hls/live/2014213/tvan01/audio_0_eng.m3u8",
-    "img": "https://i.imgur.com/6cESMfj.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "LCN (720p) [Geo-blocked]",
-    "type": "Actualités",
-    "url": "https://tvalive.akamaized.net/hls/live/2014213/tvan01/tvan01.m3u8",
-    "img": "https://i.imgur.com/6cESMfj.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "CKMI-DT - Global News Montreal (720p)",
-    "type": "Actualités",
-    "url": "https://live.corusdigitaldev.com/groupa/live/6bfb7f13-9d9d-4211-9c50-fb56330e4ccd/live.isml/.m3u8",
-    "img": "https://i.imgur.com/0vLVIWr.jpg",
-    "quality": "Unknown",
-    "language": "en",
-    "active": true
-  },
-  {
     "name": "ICI RDI (Adaptative) [Geo-blocked]",
     "type": "Actualités",
     "url": "https://rcavlive.akamaized.net/hls/live/704026/canrdi/master.m3u8",
@@ -45,12 +18,39 @@
     "active": true
   },
   {
+    "name": "LCN (Audio) [Geo-blocked]",
+    "type": "Actualités",
+    "url": "https://tvalive.akamaized.net/hls/live/2014213/tvan01/audio_0_eng.m3u8",
+    "img": "https://i.imgur.com/6cESMfj.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "LCN (720p) [Geo-blocked]",
+    "type": "Actualités",
+    "url": "https://tvalive.akamaized.net/hls/live/2014213/tvan01/tvan01.m3u8",
+    "img": "https://i.imgur.com/6cESMfj.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
     "name": "ICI RDI (Adaptative) (OPT-2)",
     "type": "Actualités",
     "url": "https://rcavlive.akamaized.net/hls/live/704025/xcanrdi/master.m3u8",
     "img": "https://i.imgur.com/Bb1ZiR6.jpg",
     "quality": "Unknown",
     "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "CKMI-DT - Global News Montreal (720p)",
+    "type": "Actualités",
+    "url": "https://live.corusdigitaldev.com/groupa/live/6bfb7f13-9d9d-4211-9c50-fb56330e4ccd/live.isml/.m3u8",
+    "img": "https://i.imgur.com/0vLVIWr.jpg",
+    "quality": "Unknown",
+    "language": "en",
     "active": true
   },
   {
@@ -72,64 +72,10 @@
     "active": true
   },
   {
-    "name": "BFM TV",
-    "type": "Actualités",
-    "url": "https://dz734cj5diabs.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-qm79xl5hssb6a/BFMTV_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=x&ads.app_name=x&ads.cdn=cf&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBD410000783&ads.ssai_vendor=SSSLIVE&pb_type=pb-qm79xl5hssb6a_cloudfront_mediatailor",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD410000783_20251209T004432SQUARE.png",
-    "quality": "Unknown",
-    "language": "en",
-    "active": true
-  },
-  {
-    "name": "Euronews EN DIRECT",
-    "type": "Actualités",
-    "url": "https://euronews-live-fra-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6564-restreaming/bitok/eyJzdGlkIjoiNzM3YjA1ZTktNmVlZi00ZTAzLWFjZTQtZWYzODM4OGFjNjQwIiwibWt0IjoiZnIiLCJjaCI6NjU2NCwicHRmIjoxfQ==/live/eds/euronews-fr/26032/euronews-fr.m3u8?ads.app_bundle=G15147002586&ads.app_name=x&ads.app_store_url=x&ads.content_livestream=1&ads.device_lmt=0&ads.did=test&ads.gdpr_consent=x&ads.ifa_type=tifa&ads.inv_partner_domain=rakuten.tv&ads.market=fr&ads.platform=samsung_tvplus&ads.pod_type=playerpage_midroll&ads.privacy_values=x&ads.rating=12&ads.rtv_channel_name=euronews-live-fra_fr&ads.rtv_content_id=6564&ads.rtv_language=fr&channel_id=6564&publishing_platform_id=1&tenant_identifier=rtv",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600004SS_20250415T020856SQUARE.png",
-    "quality": "Unknown",
-    "language": "en",
-    "active": true
-  },
-  {
     "name": "Reuters",
     "type": "Actualités",
     "url": "https://amg00453-reuters-amg00453c1-samsung-fr-2112.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-samsungfr/playlist.m3u8?ads.did=test&ads.dnt=0&ads.app_domain=x&ads.app_name=x&ads.tc_string=x&ads.coppa=0",
     "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD490000195_20241015T042818SQUARE.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Al Jazeera [Geo-blocked]",
-    "type": "Actualités",
-    "url": "https://pb-8habnmkpu3a1u.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-8habnmkpu3a1u/AlJazeera_GB.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FR23000013B&ads.ssai_vendor=SSSLIVE&pb_type=pb-8habnmkpu3a1u_akamai_mediatailor",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR23000013B_20251118T015405SQUARE.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "RMC TALK INFO",
-    "type": "Actualités",
-    "url": "https://d18ee33zhgsdbo.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-vqhna4jcmktbs/RMC_TALK_INFO_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=x&ads.app_name=x&ads.cdn=cf&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FR300005WY&ads.ssai_vendor=SSSLIVE&pb_type=pb-vqhna4jcmktbs_cloudfront_mediatailor",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR300005WY_20241015T042807SQUARE.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Tech & Co",
-    "type": "Actualités",
-    "url": "https://d298094nyxmhvl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ymrssnfjphw19/Tech_and_Co_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=x&ads.app_name=x&ads.cdn=cf&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBD4100010ZZ&ads.ssai_vendor=SSSLIVE&pb_type=pb-ymrssnfjphw19_cloudfront_mediatailor",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4100010ZZ_20241015T042850SQUARE.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "BFM 2",
-    "type": "Actualités",
-    "url": "https://pb-qm8ret4yib2ue.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-qm8ret4yib2ue/BFM2_FR.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FR1400003Y0&ads.ssai_vendor=SSSLIVE&pb_type=pb-qm8ret4yib2ue_akamai_mediatailor",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1400003Y0_20241015T040216SQUARE.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -144,6 +90,33 @@
     "active": true
   },
   {
+    "name": "Euronews EN DIRECT",
+    "type": "Actualités",
+    "url": "https://euronews-live-fra-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6564-restreaming/bitok/eyJzdGlkIjoiNzM3YjA1ZTktNmVlZi00ZTAzLWFjZTQtZWYzODM4OGFjNjQwIiwibWt0IjoiZnIiLCJjaCI6NjU2NCwicHRmIjoxfQ==/live/eds/euronews-fr/26032/euronews-fr.m3u8?ads.app_bundle=G15147002586&ads.app_name=x&ads.app_store_url=x&ads.content_livestream=1&ads.device_lmt=0&ads.did=test&ads.gdpr_consent=x&ads.ifa_type=tifa&ads.inv_partner_domain=rakuten.tv&ads.market=fr&ads.platform=samsung_tvplus&ads.pod_type=playerpage_midroll&ads.privacy_values=x&ads.rating=12&ads.rtv_channel_name=euronews-live-fra_fr&ads.rtv_content_id=6564&ads.rtv_language=fr&channel_id=6564&publishing_platform_id=1&tenant_identifier=rtv",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600004SS_20250415T020856SQUARE.png",
+    "quality": "Unknown",
+    "language": "en",
+    "active": true
+  },
+  {
+    "name": "Bloomberg TV+",
+    "type": "Actualités",
+    "url": "https://995e2d68.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9CbG9vbWJlcmdUVkZyYW5jZV9ITFM/playlist.m3u8?ads.wurl_channel=2029&ads.wurl_name=BloombergTVFrance&ads.coppa=0&ads.psid=test&ads.targetopt=0&ads.app_domain=x&ads.app_name=x&ads.consent=x&ads.privacy_values=x",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1400004VF_20250603T004911SQUARE.png",
+    "quality": "Unknown",
+    "language": "en",
+    "active": true
+  },
+  {
+    "name": "Al Jazeera [Geo-blocked]",
+    "type": "Actualités",
+    "url": "https://pb-8habnmkpu3a1u.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-8habnmkpu3a1u/AlJazeera_GB.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FR23000013B&ads.ssai_vendor=SSSLIVE&pb_type=pb-8habnmkpu3a1u_akamai_mediatailor",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR23000013B_20251118T015405SQUARE.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
     "name": "Sky News International",
     "type": "Actualités",
     "url": "https://dqco14bu26p3z.cloudfront.net/30505/88818604/hls/master.m3u8?ads.xumo_channelId=88818604&ads.xumo_streamId=88818604&ads.caid=SkyNewsAmericas&ads.csid=samsungtvplus_fr_skynewsamericas_ssai&ads.sfid=&ads.afid=SkyNewsAmericas&ads.xumo_platform=samsung&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=&ads._fw_did=test&ads._fw_content_category=IAB12&ads._fw_content_genre=News&ads._fw_content_language=en&ads._fw_content_rating=tv-PG&ads._fw_deviceMake=samsung&ads._fw_gdpr=&ads._fw_gdpr_consent=x&ads._fw_h_x_country=FR&ads.appVersion=&ads.appName=x&ads.xumo_contentId=&ads.xumo_contentName=&ads.xumo_providerId=0&ads.xumo_providerName=0&ads.xumo_adsystem=mediatailor&ads.xumo_channelName=&ads.tpcl=MIDROLL&ads._fw_app_store_url=x",
@@ -153,10 +126,46 @@
     "active": true
   },
   {
+    "name": "BFM TV",
+    "type": "Actualités",
+    "url": "https://dz734cj5diabs.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-qm79xl5hssb6a/BFMTV_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=x&ads.app_name=x&ads.cdn=cf&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBD410000783&ads.ssai_vendor=SSSLIVE&pb_type=pb-qm79xl5hssb6a_cloudfront_mediatailor",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD410000783_20251209T004432SQUARE.png",
+    "quality": "Unknown",
+    "language": "en",
+    "active": true
+  },
+  {
+    "name": "RMC TALK INFO",
+    "type": "Actualités",
+    "url": "https://d18ee33zhgsdbo.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-vqhna4jcmktbs/RMC_TALK_INFO_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=x&ads.app_name=x&ads.cdn=cf&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FR300005WY&ads.ssai_vendor=SSSLIVE&pb_type=pb-vqhna4jcmktbs_cloudfront_mediatailor",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR300005WY_20241015T042807SQUARE.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
     "name": "BFM Business",
     "type": "Actualités",
     "url": "https://d3k1hz1izayob5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-i85f6w1ktzvb3/BFM_Buisness_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=x&ads.app_name=x&ads.cdn=cf&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBD4100006OC&ads.ssai_vendor=SSSLIVE&pb_type=pb-i85f6w1ktzvb3_cloudfront_mediatailor",
     "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4100006OC_20241015T040218SQUARE.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "BFM 2",
+    "type": "Actualités",
+    "url": "https://doqummfqb4smz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-qm8ret4yib2ue/BFM2_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=x&ads.app_name=x&ads.cdn=cf&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FR1400003Y0&ads.ssai_vendor=SSSLIVE&pb_type=pb-qm8ret4yib2ue_cloudfront_mediatailor",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1400003Y0_20241015T040216SQUARE.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "Tech & Co",
+    "type": "Actualités",
+    "url": "https://pb-ymrssnfjphw19.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ymrssnfjphw19/Tech_and_Co_FR.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBD4100010ZZ&ads.ssai_vendor=SSSLIVE&pb_type=pb-ymrssnfjphw19_akamai_mediatailor",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4100010ZZ_20241015T042850SQUARE.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -171,15 +180,6 @@
     "active": true
   },
   {
-    "name": "CBFT-DT - ICI Radio-Canada Télé Montréal HD (Montréal) (1080p)",
-    "type": "Généraliste",
-    "url": "https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master_5000.m3u8",
-    "img": "https://i.imgur.com/NdCfrtF.png",
-    "quality": "1080p",
-    "language": "fr",
-    "active": true
-  },
-  {
     "name": "CBAFT-DT - ICI Radio-Canada Télé Acadie (Moncton) (720p) [Geo-blocked]",
     "type": "Généraliste",
     "url": "https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master_3000.m3u8",
@@ -189,19 +189,19 @@
     "active": true
   },
   {
-    "name": "CJBR-DT - ICI Radio-Canada Télé Est-Québec (Rimouski) (720p) [Geo-blocked]",
+    "name": "CBFT-DT - ICI Radio-Canada Télé Montréal HD (Montréal) (1080p)",
     "type": "Généraliste",
-    "url": "https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master_3000.m3u8",
-    "img": "https://i.imgur.com/hTXZMsX.png",
-    "quality": "Unknown",
+    "url": "https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master_5000.m3u8",
+    "img": "https://i.imgur.com/NdCfrtF.png",
+    "quality": "1080p",
     "language": "fr",
     "active": true
   },
   {
-    "name": "CKTV-DT - ICI Radio-Canada Télé Saguenay-Lac-St-Jean (Saguenay) (720p) [Geo-blocked]",
+    "name": "CJBR-DT - ICI Radio-Canada Télé Est-Québec (Rimouski) (720p) [Geo-blocked]",
     "type": "Généraliste",
-    "url": "https://rcavlive.akamaized.net/hls/live/704023/cancktv/master_3000.m3u8",
-    "img": "https://i.imgur.com/wMQGKoP.png",
+    "url": "https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master_3000.m3u8",
+    "img": "https://i.imgur.com/hTXZMsX.png",
     "quality": "Unknown",
     "language": "fr",
     "active": true
@@ -216,10 +216,10 @@
     "active": true
   },
   {
-    "name": "CKTM-DT - ICI Radio-Canada Télé Mauricie - Centre-du-Québec (Trois-Rivières) (720p) [Geo-blocked]",
+    "name": "CKTV-DT - ICI Radio-Canada Télé Saguenay-Lac-St-Jean (Saguenay) (720p) [Geo-blocked]",
     "type": "Généraliste",
-    "url": "https://rcavlive.akamaized.net/hls/live/704021/cancktm/master_3000.m3u8",
-    "img": "https://i.imgur.com/jjnIzML.png",
+    "url": "https://rcavlive.akamaized.net/hls/live/704023/cancktv/master_3000.m3u8",
+    "img": "https://i.imgur.com/wMQGKoP.png",
     "quality": "Unknown",
     "language": "fr",
     "active": true
@@ -234,19 +234,19 @@
     "active": true
   },
   {
-    "name": "CBOFT-DT -ICI Radio-Canada Télé Ottawa - Gatineau (Ottawa) (720p) [Geo-blocked]",
+    "name": "CKTM-DT - ICI Radio-Canada Télé Mauricie - Centre-du-Québec (Trois-Rivières) (720p) [Geo-blocked]",
     "type": "Généraliste",
-    "url": "https://rcavlive.akamaized.net/hls/live/664046/cancboft/master_3000.m3u8",
-    "img": "https://i.imgur.com/PiYf9p0.png",
+    "url": "https://rcavlive.akamaized.net/hls/live/704021/cancktm/master_3000.m3u8",
+    "img": "https://i.imgur.com/jjnIzML.png",
     "quality": "Unknown",
     "language": "fr",
     "active": true
   },
   {
-    "name": "CBFT-DT - ICI Radio-Canada Télé Montréal (Montréal) (720p)",
+    "name": "CBOFT-DT -ICI Radio-Canada Télé Ottawa - Gatineau (Ottawa) (720p) [Geo-blocked]",
     "type": "Généraliste",
-    "url": "https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master_3000.m3u8",
-    "img": "https://i.imgur.com/ExX8Ojc.png",
+    "url": "https://rcavlive.akamaized.net/hls/live/664046/cancboft/master_3000.m3u8",
+    "img": "https://i.imgur.com/PiYf9p0.png",
     "quality": "Unknown",
     "language": "fr",
     "active": true
@@ -279,15 +279,6 @@
     "active": true
   },
   {
-    "name": "CBUFT-DT - ICI Radio-Canada Télé Colombie-Britannique - Yukon (Vancouver) (720p) [Geo-blocked]",
-    "type": "Généraliste",
-    "url": "https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master_3000.m3u8",
-    "img": "https://i.imgur.com/bfqHfNX.png",
-    "quality": "Unknown",
-    "language": "fr",
-    "active": true
-  },
-  {
     "name": "CBXFT-DT - ICI Radio-Canada Télé Alberta (Edmonton) (720p) [Geo-blocked]",
     "type": "Généraliste",
     "url": "https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master_3000.m3u8",
@@ -297,9 +288,54 @@
     "active": true
   },
   {
+    "name": "CBUFT-DT - ICI Radio-Canada Télé Colombie-Britannique - Yukon (Vancouver) (720p) [Geo-blocked]",
+    "type": "Généraliste",
+    "url": "https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master_3000.m3u8",
+    "img": "https://i.imgur.com/bfqHfNX.png",
+    "quality": "Unknown",
+    "language": "fr",
+    "active": true
+  },
+  {
+    "name": "CFHD-DT - ICI TV (720p)",
+    "type": "Généraliste",
+    "url": "https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8",
+    "img": "https://i.imgur.com/i3xFNPE.png",
+    "quality": "1080p",
+    "language": "en",
+    "active": true
+  },
+  {
+    "name": "CBFT-DT - ICI Radio-Canada Télé Montréal (Montréal) (720p)",
+    "type": "Généraliste",
+    "url": "https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master_3000.m3u8",
+    "img": "https://i.imgur.com/ExX8Ojc.png",
+    "quality": "Unknown",
+    "language": "fr",
+    "active": true
+  },
+  {
     "name": "ICI Tele Est-Quebec (Rimouski) (720p) [Geo-blocked]",
     "type": "Généraliste",
     "url": "https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master_3000.m3u8|X-Forwarded-For=24.37.42.200",
+    "img": "https://i.imgur.com/rQyoWsy.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "ICI Tele Estrie (Sherbrooke) (720p) [Geo-blocked]",
+    "type": "Généraliste",
+    "url": "https://rcavlive.akamaized.net/hls/live/704016/cancksh/master_3000.m3u8|X-Forwarded-For=24.37.42.200",
+    "img": "https://i.imgur.com/rQyoWsy.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "ICI Tele Mauricie (Trois-Rivières) (720p) [Geo-blocked]",
+    "type": "Généraliste",
+    "url": "https://rcavlive.akamaized.net/hls/live/704021/cancktm/master_3000.m3u8|X-Forwarded-For=24.37.42.200",
     "img": "https://i.imgur.com/rQyoWsy.png",
     "quality": "Unknown",
     "language": "unknown",
@@ -324,33 +360,6 @@
     "active": true
   },
   {
-    "name": "ICI Tele Estrie (Sherbrooke) (720p) [Geo-blocked]",
-    "type": "Généraliste",
-    "url": "https://rcavlive.akamaized.net/hls/live/704016/cancksh/master_3000.m3u8|X-Forwarded-For=24.37.42.200",
-    "img": "https://i.imgur.com/rQyoWsy.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "ICI Tele Mauricie (Trois-Rivières) (720p) [Geo-blocked]",
-    "type": "Généraliste",
-    "url": "https://rcavlive.akamaized.net/hls/live/704021/cancktm/master_3000.m3u8|X-Forwarded-For=24.37.42.200",
-    "img": "https://i.imgur.com/rQyoWsy.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "ICI Tele Saguenay (720p) [Geo-blocked]",
-    "type": "Généraliste",
-    "url": "https://rcavlive.akamaized.net/hls/live/704023/cancktv/master_3000.m3u8|X-Forwarded-For=24.37.42.200",
-    "img": "https://i.imgur.com/rQyoWsy.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
     "name": "ICI Tele Ottawa-Gatineau (720p) [Geo-blocked]",
     "type": "Généraliste",
     "url": "https://rcavlive.akamaized.net/hls/live/664046/cancboft/master_3000.m3u8|X-Forwarded-For=24.37.42.200",
@@ -369,6 +378,24 @@
     "active": true
   },
   {
+    "name": "ICI Tele Acadie (Moncton) (720p) [Geo-blocked]",
+    "type": "Généraliste",
+    "url": "https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master_3000.m3u8|X-Forwarded-For=24.37.42.200",
+    "img": "https://i.imgur.com/rQyoWsy.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "ICI Tele Saguenay (720p) [Geo-blocked]",
+    "type": "Généraliste",
+    "url": "https://rcavlive.akamaized.net/hls/live/704023/cancktv/master_3000.m3u8|X-Forwarded-For=24.37.42.200",
+    "img": "https://i.imgur.com/rQyoWsy.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
     "name": "ICI Tele Alberta (Edmonton) (720p) [Geo-blocked]",
     "type": "Généraliste",
     "url": "https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master_3000.m3u8|X-Forwarded-For=24.37.42.200",
@@ -378,12 +405,12 @@
     "active": true
   },
   {
-    "name": "CFHD-DT - ICI TV (720p)",
+    "name": "ICI Tele Ontario (Toronto) (720p) [Geo-blocked]",
     "type": "Généraliste",
-    "url": "https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8",
-    "img": "https://i.imgur.com/i3xFNPE.png",
-    "quality": "1080p",
-    "language": "en",
+    "url": "https://rcavlive.akamaized.net/hls/live/704022/cancblft/master_3000.m3u8|X-Forwarded-For=24.37.42.200",
+    "img": "https://i.imgur.com/rQyoWsy.png",
+    "quality": "Unknown",
+    "language": "unknown",
     "active": true
   },
   {
@@ -405,27 +432,9 @@
     "active": true
   },
   {
-    "name": "ICI Tele Acadie (Moncton) (720p) [Geo-blocked]",
-    "type": "Généraliste",
-    "url": "https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master_3000.m3u8|X-Forwarded-For=24.37.42.200",
-    "img": "https://i.imgur.com/rQyoWsy.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
     "name": "ICI Tele Saskatchewan (Regina) (720p) [Geo-blocked]",
     "type": "Généraliste",
     "url": "https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master_3000.m3u8|X-Forwarded-For=24.37.42.200",
-    "img": "https://i.imgur.com/rQyoWsy.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "ICI Tele Ontario (Toronto) (720p) [Geo-blocked]",
-    "type": "Généraliste",
-    "url": "https://rcavlive.akamaized.net/hls/live/704022/cancblft/master_3000.m3u8|X-Forwarded-For=24.37.42.200",
     "img": "https://i.imgur.com/rQyoWsy.png",
     "quality": "Unknown",
     "language": "unknown",
@@ -477,37 +486,10 @@
     "active": true
   },
   {
-    "name": "Hard Knocks (1080p) [Not 24/7] [Geo-blocked]",
-    "type": "Sports",
-    "url": "https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-SportsTribal/121.m3u8",
-    "img": "https://i.imgur.com/nt9B6jx.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
     "name": "NFL Network (1080p)",
     "type": "Sports",
     "url": "http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Willow Sports (1080p)",
-    "type": "Sports",
-    "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8",
-    "img": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "The Cowboy Channel Canada (1080p)",
-    "type": "Sports",
-    "url": "https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8",
-    "img": "https://i.imgur.com/xwntWOP.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -522,10 +504,28 @@
     "active": true
   },
   {
+    "name": "Willow Sports (1080p)",
+    "type": "Sports",
+    "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8",
+    "img": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
     "name": "TSN The Ocho (1080p)",
     "type": "Sports",
     "url": "https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8",
     "img": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "The Cowboy Channel Canada (1080p)",
+    "type": "Sports",
+    "url": "https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8",
+    "img": "https://i.imgur.com/xwntWOP.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -537,6 +537,24 @@
     "img": "https://i.imgur.com/Lj69WbR.png",
     "quality": "Unknown",
     "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "Hard Knocks (1080p) [Not 24/7] [Geo-blocked]",
+    "type": "Sports",
+    "url": "https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-SportsTribal/121.m3u8",
+    "img": "https://i.imgur.com/nt9B6jx.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "TVRS - Longueuil (1080p) [Geo-blocked]",
+    "type": "Communautaire",
+    "url": "https://stream.castr.com/63bf0d473321d4909a3876ad/live_d6983bc091e611edbddd7fe8982d8daf/index.fmp4.m3u8|Referer=https://player.castr.com/",
+    "img": "https://i.imgur.com/w9XCbWX.jpg",
+    "quality": "Unknown",
+    "language": "en",
     "active": true
   },
   {
@@ -558,12 +576,12 @@
     "active": true
   },
   {
-    "name": "TVRS - Longueuil (1080p) [Geo-blocked]",
-    "type": "Communautaire",
-    "url": "https://stream.castr.com/63bf0d473321d4909a3876ad/live_d6983bc091e611edbddd7fe8982d8daf/index.fmp4.m3u8|Referer=https://player.castr.com/",
-    "img": "https://i.imgur.com/w9XCbWX.jpg",
+    "name": "Assnat (360p)",
+    "type": "Affaires Publiques",
+    "url": "https://diffusionm.assnat.qc.ca/diffusion/canal17/playlist.m3u8",
+    "img": "https://i.imgur.com/xKNnoci.png",
     "quality": "Unknown",
-    "language": "en",
+    "language": "unknown",
     "active": true
   },
   {
@@ -571,24 +589,6 @@
     "type": "Thématique",
     "url": "https://temoindirect.akamaized.net/no/V-MOICIE/V-MOICIE.isml/V-MOICIE.m3u8",
     "img": "https://i.imgur.com/ydf6WFN.jpeg",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "LCN master",
-    "type": "Quebec TV",
-    "url": "https://tvalcn.akamaized.net/hls/live/2013847/tvalcn01/master.m3u8",
-    "img": "",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Assnat (360p)",
-    "type": "Affaires Publiques",
-    "url": "https://diffusionm.assnat.qc.ca/diffusion/canal17/playlist.m3u8",
-    "img": "https://i.imgur.com/xKNnoci.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -603,28 +603,19 @@
     "active": true
   },
   {
-    "name": "FRANCE 3",
-    "type": "TNT",
-    "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france3.m3u8",
-    "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-3-fr.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "FRANCE 5",
-    "type": "TNT",
-    "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france5.m3u8",
-    "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-5-fr.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
     "name": "FRANCE 2",
     "type": "TNT",
     "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france2.m3u8",
     "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-2-fr.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "FRANCE 3",
+    "type": "TNT",
+    "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france3.m3u8",
+    "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-3-fr.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -657,6 +648,15 @@
     "active": true
   },
   {
+    "name": "FRANCE 5",
+    "type": "TNT",
+    "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france5.m3u8",
+    "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-5-fr.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
     "name": "FRANCE INFO",
     "type": "TNT",
     "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/franceinfo.m3u8",
@@ -684,6 +684,15 @@
     "active": true
   },
   {
+    "name": "RMC STORY",
+    "type": "TNT",
+    "url": "https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8",
+    "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/rmc-story-fr.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
     "name": "L'ÉQUIPE TV",
     "type": "TNT",
     "url": "https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8",
@@ -693,10 +702,10 @@
     "active": true
   },
   {
-    "name": "RMC STORY",
+    "name": "RMC DÉCOUVERTE",
     "type": "TNT",
-    "url": "https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8",
-    "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/rmc-story-fr.png",
+    "url": "https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8",
+    "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/rmc-decouverte-fr.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -711,19 +720,19 @@
     "active": true
   },
   {
-    "name": "RMC DÉCOUVERTE",
+    "name": "RMC LIFE",
     "type": "TNT",
-    "url": "https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8",
-    "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/rmc-decouverte-fr.png",
+    "url": "https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8",
+    "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/rmc-life-fr.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
   },
   {
-    "name": "RMC LIFE",
-    "type": "TNT",
-    "url": "https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8",
-    "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/rmc-life-fr.png",
+    "name": "LCN master",
+    "type": "Quebec TV",
+    "url": "https://tvalcn.akamaized.net/hls/live/2013847/tvalcn01/master.m3u8",
+    "img": "",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -738,21 +747,21 @@
     "active": true
   },
   {
-    "name": "TV5MONDE FBSM [Geo-blocked]",
-    "type": "Séries et Divertissements",
-    "url": "https://ott.tv5monde.com/Content/HLS/Live/channel(fbs)/index.m3u8",
-    "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/tv5-monde-fr.png",
-    "quality": "Unknown",
-    "language": "en",
-    "active": true
-  },
-  {
     "name": "ENQUÊTES DE CHOC",
     "type": "Séries et Divertissements",
     "url": "https://rakutenaa-fastmedia-enquetesdechoc-rakuten-wf6ya.amagi.tv/playlist/rakutenAA-fastmedia-enquetesdechoc-rakuten/playlist.m3u8",
     "img": "https://freebox.cdn.scw.iliad.fr/medium_E02656638_HHSEUK_007310_Flag_A_Overlay_Home_Screen_1_1_Sq_1000x1000px_Template_v02_copie_8aaa923ce1.jpg",
     "quality": "Unknown",
     "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "TV5MONDE FBSM [Geo-blocked]",
+    "type": "Séries et Divertissements",
+    "url": "https://ott.tv5monde.com/Content/HLS/Live/channel(fbs)/index.m3u8",
+    "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/tv5-monde-fr.png",
+    "quality": "Unknown",
+    "language": "en",
     "active": true
   },
   {
@@ -774,19 +783,19 @@
     "active": true
   },
   {
-    "name": "GONG",
+    "name": "MGG E-SPORT",
     "type": "Séries et Divertissements",
-    "url": "https://amg01596-gongnetworks-gong-samsungfr-2q4y3.amagi.tv/playlist/amg01596-gongnetworks-gong-samsungfr/playlist.m3u8",
-    "img": "https://i.ibb.co/MMpFXQL/gong.jpg",
+    "url": "https://d1mdvi698umja9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-kuib43fy5umqi-ssai-prd/mgg.m3u8",
+    "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/mgg-tv-fr.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
   },
   {
-    "name": "MGG E-SPORT",
+    "name": "GONG",
     "type": "Séries et Divertissements",
-    "url": "https://d1mdvi698umja9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-kuib43fy5umqi-ssai-prd/mgg.m3u8",
-    "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/mgg-tv-fr.png",
+    "url": "https://amg01596-gongnetworks-gong-samsungfr-2q4y3.amagi.tv/playlist/amg01596-gongnetworks-gong-samsungfr/playlist.m3u8",
+    "img": "https://i.ibb.co/MMpFXQL/gong.jpg",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -801,15 +810,6 @@
     "active": true
   },
   {
-    "name": "LG 1:FILM",
-    "type": "Cinéma",
-    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13954",
-    "img": "https://lge-static.ottera.tv/prod/lge/linear_channel/logo/1600x400/lg1film_epg_white_2.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
     "name": "LG 1",
     "type": "Cinéma",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=12782",
@@ -819,28 +819,19 @@
     "active": true
   },
   {
+    "name": "LG 1:FILM",
+    "type": "Cinéma",
+    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13954",
+    "img": "https://lge-static.ottera.tv/prod/lge/linear_channel/logo/1600x400/lg1film_epg_white_2.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
     "name": "LG 1:SPOTLIGHT",
     "type": "Cinéma",
     "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13956",
     "img": "https://lge-static.ottera.tv/prod/lge/linear_channel/logo/1600x400/lg1spt_epg_white_3.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "FREQUENCE NOVELAS",
-    "type": "Cinéma",
-    "url": "https://amg00711-zylo-amg00711c4-rakuten-us-769.playouts.now.amagi.tv/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8",
-    "img": "https://buddytv.netlify.app/img/no-logo.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "CINE WESTERN",
-    "type": "Cinéma",
-    "url": "https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8",
-    "img": "https://static.wixstatic.com/media/6ba705_157c0663b69041e0a7c5b543e83f53e0~mv2.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -873,10 +864,19 @@
     "active": true
   },
   {
-    "name": "EMOTION'L",
+    "name": "CINE WESTERN",
     "type": "Cinéma",
-    "url": "https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8",
-    "img": "https://static.wixstatic.com/media/6ba705_5193d9a37da44d3898aed28bb9177835~mv2.png",
+    "url": "https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8",
+    "img": "https://static.wixstatic.com/media/6ba705_157c0663b69041e0a7c5b543e83f53e0~mv2.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "FREQUENCE NOVELAS",
+    "type": "Cinéma",
+    "url": "https://amg00711-zylo-amg00711c4-rakuten-us-769.playouts.now.amagi.tv/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -900,6 +900,33 @@
     "active": true
   },
   {
+    "name": "EMOTION'L",
+    "type": "Cinéma",
+    "url": "https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8",
+    "img": "https://static.wixstatic.com/media/6ba705_5193d9a37da44d3898aed28bb9177835~mv2.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "Top Films - Rakuten TV",
+    "type": "Cinéma",
+    "url": "https://top-movies-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-5986-playout/master.m3u8?ads.app_bundle=G15147002586&ads.app_name=x&ads.app_store_url=x&ads.content_livestream=0&ads.device_lmt=0&ads.did=test&ads.gdpr_consent=x&ads.ifa_type=tifa&ads.inv_partner_domain=rakuten.tv&ads.market=fr&ads.platform=samsung_tvplus&ads.pod_type=playerpage_midroll&ads.privacy_values=x&ads.rtv_channel_name=top-movies-rakuten-tv_fr&ads.rtv_content_id=5986&ads.rtv_language=fr&channel_id=5986&publishing_platform_id=1&tenant_identifier=rtv",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600007CB_20250415T020909SQUARE.png",
+    "quality": "Unknown",
+    "language": "en",
+    "active": true
+  },
+  {
+    "name": "Famille - Rakuten TV",
+    "type": "Cinéma",
+    "url": "https://family-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6206-playout/master.m3u8?ads.app_bundle=G15147002586&ads.app_name=x&ads.app_store_url=x&ads.content_livestream=0&ads.device_lmt=0&ads.did=test&ads.gdpr_consent=x&ads.ifa_type=tifa&ads.inv_partner_domain=rakuten.tv&ads.market=fr&ads.platform=samsung_tvplus&ads.pod_type=playerpage_midroll&ads.privacy_values=x&ads.rtv_channel_name=family-rakuten-tv_fr&ads.rtv_content_id=6206&ads.rtv_language=fr&channel_id=6206&publishing_platform_id=1&tenant_identifier=rtv",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600001PI_20251230T031018SQUARE.png",
+    "quality": "Unknown",
+    "language": "en",
+    "active": true
+  },
+  {
     "name": "Brefcinema",
     "type": "Cinéma",
     "url": "https://c3776ebb1c7742cb9c0191b41b8b2432.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/Samsung-fr_Brefcinema/playlist.m3u8?ads.wurl_channel=981&ads.wurl_name=Brefcinema&ads.coppa=0&ads.psid=test&ads.targetopt=0&ads.app_domain=x&ads.app_name=x&ads.consent=x&ads.privacy_values=x",
@@ -918,24 +945,6 @@
     "active": true
   },
   {
-    "name": "Ciné Nanar",
-    "type": "Cinéma",
-    "url": "https://pb-lq736ihionrbw.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-lq736ihionrbw/Cinenanar_FR.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBB39000020C&ads.ssai_vendor=SSSLIVE&pb_type=pb-lq736ihionrbw_akamai_mediatailor",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBB39000020C_20250902T003655SQUARE.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Famille - Rakuten TV",
-    "type": "Cinéma",
-    "url": "https://family-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6206-playout/master.m3u8?ads.app_bundle=G15147002586&ads.app_name=x&ads.app_store_url=x&ads.content_livestream=0&ads.device_lmt=0&ads.did=test&ads.gdpr_consent=x&ads.ifa_type=tifa&ads.inv_partner_domain=rakuten.tv&ads.market=fr&ads.platform=samsung_tvplus&ads.pod_type=playerpage_midroll&ads.privacy_values=x&ads.rtv_channel_name=family-rakuten-tv_fr&ads.rtv_content_id=6206&ads.rtv_language=fr&channel_id=6206&publishing_platform_id=1&tenant_identifier=rtv",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600001PI_20251230T031018SQUARE.png",
-    "quality": "Unknown",
-    "language": "en",
-    "active": true
-  },
-  {
     "name": "Family Club",
     "type": "Cinéma",
     "url": "https://det2odutvx3tz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xjqxed9wi5nj8/FamilyClub_FR.m3u8?ads.device_did=test&ads.device_dnt=0&ads.app_domain=x&ads.app_name=x&ads.consent=x&ads.ssai_vendor=SSSLIVE&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBD2300001UQ",
@@ -945,30 +954,12 @@
     "active": true
   },
   {
-    "name": "Top Films - Rakuten TV",
-    "type": "Cinéma",
-    "url": "https://top-movies-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-5986-playout/master.m3u8?ads.app_bundle=G15147002586&ads.app_name=x&ads.app_store_url=x&ads.content_livestream=0&ads.device_lmt=0&ads.did=test&ads.gdpr_consent=x&ads.ifa_type=tifa&ads.inv_partner_domain=rakuten.tv&ads.market=fr&ads.platform=samsung_tvplus&ads.pod_type=playerpage_midroll&ads.privacy_values=x&ads.rtv_channel_name=top-movies-rakuten-tv_fr&ads.rtv_content_id=5986&ads.rtv_language=fr&channel_id=5986&publishing_platform_id=1&tenant_identifier=rtv",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600007CB_20250415T020909SQUARE.png",
-    "quality": "Unknown",
-    "language": "en",
-    "active": true
-  },
-  {
     "name": "Moviesphere [Geo-blocked]",
     "type": "Cinéma",
-    "url": "https://jmp2.uk/stvp-FR42000023H",
+    "url": "https://amg00353-amg00353c72-samsung-fr-10408.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00353-lionsgatetvfast-moviespherefravtt-samsungfr/playlist.m3u8?ads.did=test&ads.dnt=0&ads.app_domain=x&ads.app_name=x&ads.tc_string=x&ads.coppa=0",
     "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR42000023H_20251209T004507SQUARE.png",
     "quality": "Unknown",
     "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Pluto TV Ciné",
-    "type": "Cinéma",
-    "url": "https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/v2/stitch/embed/hls/channel/5ff5eb810e2996000768c0e2/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=0&deviceId=test&advertisingId=test&us_privacy=x&samsung_app_domain=x&samsung_app_name=x&profileLimit=&profileFloor=&embedPartner=samsung-tvplus&masterJWTPassthrough=1&authToken=eyJhbGciOiJIUzI1NiIsImtpZCI6ImQwYTFlN2JiLWU2YTMtNDYxZi05MDgxLTMxMzExOWVmY2U3ZSIsInR5cCI6IkpXVCJ9.eyJwYXJ0bmVyIjoic2Ftc3VuZ3R2cGx1cyIsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckZpbGxlck92ZXJyaWRlIjp7InZhbHVlIjoic2Ftc3VuZ3R2In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiZGlzYWJsZWQifSwic3RpdGNoZXJIbHNOZ1ZsbCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJQYXJ0bmVyU2hvd1NsYXRlIjp7ImVuYWJsZWQiOnRydWV9fSwiaXNzIjoic2VydmljZS1wYXJ0bmVyLWF1dGgucGx1dG8udHYiLCJzdWIiOiJwcmk6djE6cGx1dG86ZGV2aWNlczpjMkZ0YzNWdVozUjJjR3gxY3c9PSIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTg2MzAxMTMsImlhdCI6MTc5ODU0MzcxMywianRpIjoiNWQxNGQxNDgtYzk3Ny00OTE5LWJlMzAtODljMTg4MDZkNjNiIn0._HkZBbsqMJF9wuXOhJW53x_UY7xkAsY_WfjBlOaESn8&gdprConsent=x&gdpr=1",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRAJ3800002W5_20241015T042543SQUARE.png",
-    "quality": "Unknown",
-    "language": "en",
     "active": true
   },
   {
@@ -981,10 +972,10 @@
     "active": true
   },
   {
-    "name": "Films Romantiques - Rakuten TV",
+    "name": "Pluto TV Ciné",
     "type": "Cinéma",
-    "url": "https://romance-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6195-playout/master.m3u8?ads.app_bundle=G15147002586&ads.app_name=x&ads.app_store_url=x&ads.content_livestream=0&ads.device_lmt=0&ads.did=test&ads.gdpr_consent=x&ads.ifa_type=tifa&ads.inv_partner_domain=rakuten.tv&ads.market=fr&ads.platform=samsung_tvplus&ads.pod_type=playerpage_midroll&ads.privacy_values=x&ads.rtv_channel_name=romance-rakuten-tv_fr&ads.rtv_content_id=6195&ads.rtv_language=fr&channel_id=6195&publishing_platform_id=1&tenant_identifier=rtv",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600003OZ_20250121T012912SQUARE.png",
+    "url": "https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/v2/stitch/embed/hls/channel/5ff5eb810e2996000768c0e2/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=0&deviceId=test&advertisingId=test&us_privacy=x&samsung_app_domain=x&samsung_app_name=x&profileLimit=&profileFloor=&embedPartner=samsung-tvplus&masterJWTPassthrough=1&authToken=eyJhbGciOiJIUzI1NiIsImtpZCI6ImQwYTFlN2JiLWU2YTMtNDYxZi05MDgxLTMxMzExOWVmY2U3ZSIsInR5cCI6IkpXVCJ9.eyJwYXJ0bmVyIjoic2Ftc3VuZ3R2cGx1cyIsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckZpbGxlck92ZXJyaWRlIjp7InZhbHVlIjoic2Ftc3VuZ3R2In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiZGlzYWJsZWQifSwic3RpdGNoZXJIbHNOZ1ZsbCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJQYXJ0bmVyU2hvd1NsYXRlIjp7ImVuYWJsZWQiOnRydWV9fSwiaXNzIjoic2VydmljZS1wYXJ0bmVyLWF1dGgucGx1dG8udHYiLCJzdWIiOiJwcmk6djE6cGx1dG86ZGV2aWNlczpjMkZ0YzNWdVozUjJjR3gxY3c9PSIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTg3MTY1MTQsImlhdCI6MTc5ODYzMDExNCwianRpIjoiNzNmMjNiNmMtZTFjYS00MDAxLWExNGUtMGRkZjY1MWIzNjdmIn0.T-xhioa9YNO_iR1dGYY3jiHbYRfGHv-2W_Tpm3_LOUk&gdprConsent=x&gdpr=1",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRAJ3800002W5_20241015T042543SQUARE.png",
     "quality": "Unknown",
     "language": "en",
     "active": true
@@ -999,19 +990,10 @@
     "active": true
   },
   {
-    "name": "Sci-Fi - Rakuten TV",
+    "name": "Ciné Nanar",
     "type": "Cinéma",
-    "url": "https://sci-fi-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-7161-playout/master.m3u8?ads.app_bundle=G15147002586&ads.app_name=x&ads.app_store_url=x&ads.content_livestream=0&ads.device_lmt=0&ads.did=test&ads.gdpr_consent=x&ads.ifa_type=tifa&ads.inv_partner_domain=rakuten.tv&ads.market=fr&ads.platform=samsung_tvplus&ads.pod_type=playerpage_midroll&ads.privacy_values=x&ads.rtv_channel_name=sci-fi-rakuten-tv_fr&ads.rtv_content_id=7161&ads.rtv_language=fr&channel_id=7161&publishing_platform_id=1&tenant_identifier=rtv",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR4100001D0_20251125T101552SQUARE.png",
-    "quality": "Unknown",
-    "language": "en",
-    "active": true
-  },
-  {
-    "name": "Top Sci-Fi",
-    "type": "Cinéma",
-    "url": "https://amg01796-amg01796c14-samsung-fr-5846.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-topscifi-samsungfr/playlist.m3u8?ads.did=test&ads.dnt=0&ads.app_domain=x&ads.app_name=x&ads.tc_string=x&ads.coppa=0",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR4600001FK_20251216T040617SQUARE.png",
+    "url": "https://pb-lq736ihionrbw.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-lq736ihionrbw/Cinenanar_FR.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBB39000020C&ads.ssai_vendor=SSSLIVE&pb_type=pb-lq736ihionrbw_akamai_mediatailor",
+    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBB39000020C_20250902T003655SQUARE.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -1026,28 +1008,10 @@
     "active": true
   },
   {
-    "name": "Runtime",
-    "type": "Cinéma",
-    "url": "https://pb-l888hshfk4g4y.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-l888hshfk4g4y/rt_fr.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBB50000016B&ads.ssai_vendor=SSSLIVE&pb_type=pb-l888hshfk4g4y_akamai_mediatailor",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBB50000016B_20241030T154324SQUARE.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Ciné Western",
-    "type": "Cinéma",
-    "url": "https://pb-2w76hcgfon16k.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-2w76hcgfon16k/CineWestern_FR.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBD19000095S&ads.ssai_vendor=SSSLIVE&pb_type=pb-2w76hcgfon16k_akamai_mediatailor",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD19000095S_20260127T040235SQUARE.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Box Office Drama",
-    "type": "Cinéma",
-    "url": "https://pb-im0xg4ngdcr3r.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-im0xg4ngdcr3r/bodrm.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FR3700003N4&ads.ssai_vendor=SSSLIVE&pb_type=pb-im0xg4ngdcr3r_akamai_mediatailor",
-    "img": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3700003N4_20250610T011321SQUARE.png",
+    "name": "FRANCE 24 FR",
+    "type": "Informations Françaises",
+    "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france24.m3u8",
+    "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-24-fr.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -1057,15 +1021,6 @@
     "type": "Informations Françaises",
     "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8",
     "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/public-senat-fr.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "FRANCE 24 FR",
-    "type": "Informations Françaises",
-    "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france24.m3u8",
-    "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-24-fr.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -1116,15 +1071,6 @@
     "active": true
   },
   {
-    "name": "INFOSPORT+",
-    "type": "Sport",
-    "url": "http://212.102.60.80/Infosport/index.m3u8",
-    "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/infosport-plus-fr.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
     "name": "FRANCE TV DOCS",
     "type": "Découverte",
     "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/docs.m3u8",
@@ -1134,7 +1080,7 @@
     "active": true
   },
   {
-    "name": "L'ÉSPRIT SORCIER TV",
+    "name": "L'ÉSPRIT SORCIER TV [Geo-blocked]",
     "type": "Découverte",
     "url": "https://edge17.vedge.infomaniak.com/livecast/ik:bazikafrica/manifest.m3u8",
     "img": "https://freebox.cdn.scw.iliad.fr/medium_220_Esprit_sorcier_alpha_orange_800x400_8e6009c26d.png",
@@ -1143,19 +1089,19 @@
     "active": true
   },
   {
+    "name": "INFOSPORT+",
+    "type": "Sport",
+    "url": "http://212.102.60.80/Infosport/index.m3u8",
+    "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/infosport-plus-fr.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
     "name": "MIEUX TV",
     "type": "Style de vie/Pratique",
     "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/mieux.m3u8",
     "img": "https://freebox.cdn.scw.iliad.fr/large_thumbnail_COULEUR_edd99e7eee.png",
-    "quality": "Unknown",
-    "language": "en",
-    "active": true
-  },
-  {
-    "name": "FASHION TV",
-    "type": "Style de vie/Pratique",
-    "url": "https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8",
-    "img": "https://freebox.cdn.scw.iliad.fr/241_21651551ee.png",
     "quality": "Unknown",
     "language": "en",
     "active": true
@@ -1170,12 +1116,12 @@
     "active": true
   },
   {
-    "name": "TRACE LATINA",
-    "type": "Musique",
-    "url": "https://amg01131-tracetv-tracelatinaes-samsungspain-d7byg.amagi.tv/playlist/amg01131-tracetv-tracelatinaes-samsungspain/playlist.m3u8",
-    "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/trace-latina-fr.png",
+    "name": "FASHION TV",
+    "type": "Style de vie/Pratique",
+    "url": "https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8",
+    "img": "https://freebox.cdn.scw.iliad.fr/241_21651551ee.png",
     "quality": "Unknown",
-    "language": "unknown",
+    "language": "en",
     "active": true
   },
   {
@@ -1188,12 +1134,12 @@
     "active": true
   },
   {
-    "name": "MADRAS FM TV",
+    "name": "TRACE LATINA",
     "type": "Musique",
-    "url": "https://edge17.vedge.infomaniak.com/livecast/ik:madrasfmtv/manifest.m3u8",
-    "img": "https://freebox.cdn.scw.iliad.fr/medium_Logo_Madras_02_f8b735e803.png",
+    "url": "https://amg01131-tracetv-tracelatinaes-samsungspain-d7byg.amagi.tv/playlist/amg01131-tracetv-tracelatinaes-samsungspain/playlist.m3u8",
+    "img": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/trace-latina-fr.png",
     "quality": "Unknown",
-    "language": "en",
+    "language": "unknown",
     "active": true
   },
   {
@@ -1206,18 +1152,18 @@
     "active": true
   },
   {
-    "name": "BBLACK! CLASSIK",
+    "name": "MADRAS FM TV",
     "type": "Musique",
-    "url": "https://edge13.vedge.infomaniak.com/livecast/ik:bblackclassik/manifest.m3u8",
-    "img": "https://i.ibb.co/JB18vMW/bblack.png",
+    "url": "https://edge17.vedge.infomaniak.com/livecast/ik:madrasfmtv/manifest.m3u8",
+    "img": "https://freebox.cdn.scw.iliad.fr/medium_Logo_Madras_02_f8b735e803.png",
     "quality": "Unknown",
-    "language": "unknown",
+    "language": "en",
     "active": true
   },
   {
-    "name": "BBLACK! AFRICA",
+    "name": "BBLACK! CLASSIK",
     "type": "Musique",
-    "url": "https://edge13.vedge.infomaniak.com/livecast/ik:bblackafrica/manifest.m3u8",
+    "url": "https://edge14.vedge.infomaniak.com/livecast/ik:bblackclassik/manifest.m3u8",
     "img": "https://i.ibb.co/JB18vMW/bblack.png",
     "quality": "Unknown",
     "language": "unknown",
@@ -1226,7 +1172,16 @@
   {
     "name": "BBLACK! CARIBBEAN",
     "type": "Musique",
-    "url": "https://edge13.vedge.infomaniak.com/livecast/ik:bblackcaribbean/manifest.m3u8",
+    "url": "https://edge14.vedge.infomaniak.com/livecast/ik:bblackcaribbean/manifest.m3u8",
+    "img": "https://i.ibb.co/JB18vMW/bblack.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "BBLACK! AFRICA",
+    "type": "Musique",
+    "url": "https://edge14.vedge.infomaniak.com/livecast/ik:bblackafrica/manifest.m3u8",
     "img": "https://i.ibb.co/JB18vMW/bblack.png",
     "quality": "Unknown",
     "language": "unknown",
@@ -1246,15 +1201,6 @@
     "type": "Régionale",
     "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLITTORAL/index.m3u8?start=LIVE&end=END",
     "img": "https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMlittoralcoul.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "BFM TOULON VAR [Geo-blocked]",
-    "type": "Régionale",
-    "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?start=LIVE&end=END",
-    "img": "https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMtouloncoul.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -1287,19 +1233,28 @@
     "active": true
   },
   {
-    "name": "BFM DICI ALPES DU SUD [Geo-blocked]",
+    "name": "BFM DICI HAUTE PROVENCE [Geo-blocked]",
     "type": "Régionale",
-    "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_ALPESDUSUD/index.m3u8?start=LIVE&end=END",
-    "img": "https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMdicialpescoul.png",
+    "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_HAUTEPROVENCE/index.m3u8?start=LIVE&end=END",
+    "img": "https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMdiciHPcoul.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
   },
   {
-    "name": "BFM DICI HAUTE PROVENCE [Geo-blocked]",
+    "name": "BFM TOULON VAR [Geo-blocked]",
     "type": "Régionale",
-    "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_HAUTEPROVENCE/index.m3u8?start=LIVE&end=END",
-    "img": "https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMdiciHPcoul.png",
+    "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?start=LIVE&end=END",
+    "img": "https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMtouloncoul.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "BFM DICI ALPES DU SUD [Geo-blocked]",
+    "type": "Régionale",
+    "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_ALPESDUSUD/index.m3u8?start=LIVE&end=END",
+    "img": "https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMdicialpescoul.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -1323,45 +1278,9 @@
     "active": true
   },
   {
-    "name": "EQUIDIA RACING GALOP",
-    "type": "Sport Multiplex",
-    "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racinggalop.m3u8",
-    "img": "https://buddytv.netlify.app/img/no-logo.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "EQUIDIA RACING TROT",
-    "type": "Sport Multiplex",
-    "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racingtrot.m3u8",
-    "img": "https://buddytv.netlify.app/img/no-logo.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
     "name": "EQUIDIA RACING MAG",
     "type": "Sport Multiplex",
     "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racingmag.m3u8",
-    "img": "https://buddytv.netlify.app/img/no-logo.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "EQUIDIA RACING 1",
-    "type": "Sport Multiplex",
-    "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing1.m3u8",
-    "img": "https://buddytv.netlify.app/img/no-logo.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "EQUIDIA RACING 3",
-    "type": "Sport Multiplex",
-    "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing3.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png",
     "quality": "Unknown",
     "language": "unknown",
@@ -1377,27 +1296,9 @@
     "active": true
   },
   {
-    "name": "EQUIDIA RACING 5",
+    "name": "EQUIDIA RACING 3",
     "type": "Sport Multiplex",
-    "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing5.m3u8",
-    "img": "https://buddytv.netlify.app/img/no-logo.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "EQUIDIA RACING 6",
-    "type": "Sport Multiplex",
-    "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing6.m3u8",
-    "img": "https://buddytv.netlify.app/img/no-logo.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "EQUIDIA RACING 7",
-    "type": "Sport Multiplex",
-    "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing7.m3u8",
+    "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing3.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png",
     "quality": "Unknown",
     "language": "unknown",
@@ -1413,9 +1314,63 @@
     "active": true
   },
   {
+    "name": "EQUIDIA RACING TROT",
+    "type": "Sport Multiplex",
+    "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racingtrot.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "EQUIDIA RACING 1",
+    "type": "Sport Multiplex",
+    "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing1.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "EQUIDIA RACING 5",
+    "type": "Sport Multiplex",
+    "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing5.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "EQUIDIA RACING GALOP",
+    "type": "Sport Multiplex",
+    "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racinggalop.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "EQUIDIA RACING 6",
+    "type": "Sport Multiplex",
+    "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing6.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
     "name": "EQUIDIA RACING 8",
     "type": "Sport Multiplex",
     "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing8.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "EQUIDIA RACING 7",
+    "type": "Sport Multiplex",
+    "url": "https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing7.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png",
     "quality": "Unknown",
     "language": "unknown",
@@ -1449,12 +1404,21 @@
     "active": true
   },
   {
-    "name": "CBC Television CBAT-DT (720p) [Geo-blocked]",
-    "type": "General",
-    "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8",
-    "img": "https://i.imgur.com/xflShTG.png",
+    "name": "IFC (1080p)",
+    "type": "Movies",
+    "url": "http://23.237.104.106:8080/USA_IFC/index.m3u8",
+    "img": "https://i.imgur.com/bQdkyF9.png",
     "quality": "Unknown",
     "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "Az Star TV (1080p)",
+    "type": "General",
+    "url": "http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8",
+    "img": "https://i.imgur.com/di3XX5L.png",
+    "quality": "Unknown",
+    "language": "en",
     "active": true
   },
   {
@@ -1467,10 +1431,10 @@
     "active": true
   },
   {
-    "name": "CBC Television CBNT-DT (720p) [Geo-blocked]",
+    "name": "CBC Television CBKT-DT (720p) [Geo-blocked]",
     "type": "General",
-    "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/CBNT-DT_2017.svg/960px-CBNT-DT_2017.svg.png",
+    "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042764/CBCRCLINEAR_TOR_10/master5.m3u8",
+    "img": "https://i.imgur.com/PWGVjsg.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -1494,10 +1458,10 @@
     "active": true
   },
   {
-    "name": "CBC Television CBKT-DT (720p) [Geo-blocked]",
+    "name": "CBC Television CBAT-DT (720p) [Geo-blocked]",
     "type": "General",
-    "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042764/CBCRCLINEAR_TOR_10/master5.m3u8",
-    "img": "https://i.imgur.com/PWGVjsg.png",
+    "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8",
+    "img": "https://i.imgur.com/xflShTG.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -1507,6 +1471,33 @@
     "type": "General",
     "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/CBC_Logo_1992-Present.svg/960px-CBC_Logo_1992-Present.svg.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "CBC Television CBWT-DT (720p) [Geo-blocked]",
+    "type": "General",
+    "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042767/CBCRCLINEAR_TOR_13/master5.m3u8",
+    "img": "https://i.imgur.com/aWNHg5z.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "CBC Television CBNT-DT (720p) [Geo-blocked]",
+    "type": "General",
+    "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/CBNT-DT_2017.svg/960px-CBNT-DT_2017.svg.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "CBC Television CBOT-DT",
+    "type": "General",
+    "url": "http://204.15.194.229:5004/auto/v5.1",
+    "img": "https://i.imgur.com/v3DJUa8.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -1530,24 +1521,6 @@
     "active": true
   },
   {
-    "name": "CBC Television CBXT-DT (720p) [Geo-blocked]",
-    "type": "General",
-    "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042765/CBCRCLINEAR_TOR_11/master5.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/CBC_Logo_1992-Present.svg/960px-CBC_Logo_1992-Present.svg.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "CBC Television CBWT-DT (720p) [Geo-blocked]",
-    "type": "General",
-    "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042767/CBCRCLINEAR_TOR_13/master5.m3u8",
-    "img": "https://i.imgur.com/aWNHg5z.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
     "name": "CBC Television CFYK-DT (720p) [Geo-blocked]",
     "type": "General",
     "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042766/CBCRCLINEAR_TOR_12/master5.m3u8",
@@ -1557,10 +1530,10 @@
     "active": true
   },
   {
-    "name": "CBC Television CBOT-DT",
+    "name": "CBC Television CBXT-DT (720p) [Geo-blocked]",
     "type": "General",
-    "url": "http://204.15.194.229:5004/auto/v5.1",
-    "img": "https://i.imgur.com/v3DJUa8.png",
+    "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042765/CBCRCLINEAR_TOR_11/master5.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/CBC_Logo_1992-Present.svg/960px-CBC_Logo_1992-Present.svg.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -1575,24 +1548,6 @@
     "active": true
   },
   {
-    "name": "Az Star TV (1080p)",
-    "type": "General",
-    "url": "http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8",
-    "img": "https://i.imgur.com/di3XX5L.png",
-    "quality": "Unknown",
-    "language": "en",
-    "active": true
-  },
-  {
-    "name": "Ici Radio-Canada Tele CBAFT-DT [Geo-blocked]",
-    "type": "General",
-    "url": "https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
-    "quality": "Unknown",
-    "language": "fr",
-    "active": true
-  },
-  {
     "name": "Gaunda Punjab TV (720p)",
     "type": "General",
     "url": "http://cdn6.live247stream.com/gaundapunjab/tv/playlist.m3u8",
@@ -1602,9 +1557,27 @@
     "active": true
   },
   {
+    "name": "DesheBideshe TV",
+    "type": "General",
+    "url": "https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8",
+    "img": "https://i.imgur.com/Ek1Ohj6.png",
+    "quality": "Unknown",
+    "language": "en",
+    "active": true
+  },
+  {
     "name": "Ici Radio-Canada Tele CBKFT-DT [Geo-blocked]",
     "type": "General",
     "url": "https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
+    "quality": "Unknown",
+    "language": "fr",
+    "active": true
+  },
+  {
+    "name": "Ici Radio-Canada Tele CBAFT-DT [Geo-blocked]",
+    "type": "General",
+    "url": "https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
     "quality": "Unknown",
     "language": "fr",
@@ -1620,10 +1593,28 @@
     "active": true
   },
   {
+    "name": "GTN Canada (1080i) [Geo-blocked]",
+    "type": "General",
+    "url": "https://streamer12.vdn.dstreamone.net/carishowtime/showtime/chunks.m3u8",
+    "img": "https://i.imgur.com/7bQPJOd.png",
+    "quality": "Unknown",
+    "language": "fr",
+    "active": true
+  },
+  {
     "name": "Ici Radio-Canada Tele CBOFT-DT [Geo-blocked]",
     "type": "General",
     "url": "https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8",
     "img": "https://i.imgur.com/373Y8Py.png",
+    "quality": "Unknown",
+    "language": "fr",
+    "active": true
+  },
+  {
+    "name": "Ici Radio-Canada Tele CBWFT-DT [Geo-blocked]",
+    "type": "General",
+    "url": "https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
     "quality": "Unknown",
     "language": "fr",
     "active": true
@@ -1638,24 +1629,6 @@
     "active": true
   },
   {
-    "name": "Ici Radio-Canada Tele CBUFT-DT [Geo-blocked]",
-    "type": "General",
-    "url": "https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
-    "quality": "Unknown",
-    "language": "fr",
-    "active": true
-  },
-  {
-    "name": "DesheBideshe TV",
-    "type": "General",
-    "url": "https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8",
-    "img": "https://i.imgur.com/Ek1Ohj6.png",
-    "quality": "Unknown",
-    "language": "en",
-    "active": true
-  },
-  {
     "name": "Ici Radio-Canada Tele CBVT-DT [Geo-blocked]",
     "type": "General",
     "url": "https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master.m3u8",
@@ -1665,18 +1638,27 @@
     "active": true
   },
   {
-    "name": "Ici Radio-Canada Tele CBXFT-DT [Geo-blocked]",
+    "name": "Ici Radio-Canada Tele CBUFT-DT [Geo-blocked]",
     "type": "General",
-    "url": "https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8",
-    "img": "https://i.imgur.com/xN4Valg.png",
+    "url": "https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
     "quality": "Unknown",
     "language": "fr",
     "active": true
   },
   {
-    "name": "Ici Radio-Canada Tele CBWFT-DT [Geo-blocked]",
+    "name": "Ayaz TV (1080p)",
     "type": "General",
-    "url": "https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8",
+    "url": "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8",
+    "img": "https://www.ayaztv.com/storage/assets/site_logo.png",
+    "quality": "Unknown",
+    "language": "en",
+    "active": true
+  },
+  {
+    "name": "Ici Radio-Canada Tele CKTM-DT [Geo-blocked]",
+    "type": "General",
+    "url": "https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
     "quality": "Unknown",
     "language": "fr",
@@ -1692,10 +1674,19 @@
     "active": true
   },
   {
-    "name": "Ici Radio-Canada Tele CKTM-DT [Geo-blocked]",
+    "name": "Ici Radio-Canada Tele CKSH-DT [Geo-blocked]",
     "type": "General",
-    "url": "https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8",
+    "url": "https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
+    "quality": "Unknown",
+    "language": "fr",
+    "active": true
+  },
+  {
+    "name": "Ici Radio-Canada Tele CBXFT-DT [Geo-blocked]",
+    "type": "General",
+    "url": "https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8",
+    "img": "https://i.imgur.com/xN4Valg.png",
     "quality": "Unknown",
     "language": "fr",
     "active": true
@@ -1710,24 +1701,6 @@
     "active": true
   },
   {
-    "name": "Ici Radio-Canada Tele CKSH-DT [Geo-blocked]",
-    "type": "General",
-    "url": "https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png",
-    "quality": "Unknown",
-    "language": "fr",
-    "active": true
-  },
-  {
-    "name": "GTN Canada (1080i) [Geo-blocked]",
-    "type": "General",
-    "url": "https://streamer12.vdn.dstreamone.net/carishowtime/showtime/chunks.m3u8",
-    "img": "https://i.imgur.com/7bQPJOd.png",
-    "quality": "Unknown",
-    "language": "fr",
-    "active": true
-  },
-  {
     "name": "NACTV",
     "type": "General",
     "url": "https://stream2.pivotalelements.com/memfs/2d2e1038-9eb2-44df-a9b9-109de5752f3b_output_0.m3u8",
@@ -1737,30 +1710,12 @@
     "active": true
   },
   {
-    "name": "Ayaz TV (1080p)",
+    "name": "Prime Asia TV (1080p)",
     "type": "General",
-    "url": "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8",
-    "img": "https://www.ayaztv.com/storage/assets/site_logo.png",
+    "url": "http://primeasia.selfip.net/Samsung/index.m3u8",
+    "img": "https://jiotvimages.cdn.jio.com/dare_images/images/Prime_Asia_HD.png",
     "quality": "Unknown",
     "language": "en",
-    "active": true
-  },
-  {
-    "name": "NTD TV Canada West",
-    "type": "General",
-    "url": "https://live.ntdtv.com/cwlive220/playlist.m3u8",
-    "img": "https://i.imgur.com/iyFXcDy.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "NTD TV Canada",
-    "type": "General",
-    "url": "https://live.ntdtv.com/mllive860/playlist.m3u8",
-    "img": "https://i.imgur.com/iyFXcDy.png",
-    "quality": "Unknown",
-    "language": "unknown",
     "active": true
   },
   {
@@ -1791,19 +1746,19 @@
     "active": true
   },
   {
-    "name": "Prime Asia TV (1080p)",
+    "name": "NTD TV Canada West",
     "type": "General",
-    "url": "http://primeasia.selfip.net/Samsung/index.m3u8",
-    "img": "https://jiotvimages.cdn.jio.com/dare_images/images/Prime_Asia_HD.png",
+    "url": "https://live.ntdtv.com/cwlive220/playlist.m3u8",
+    "img": "https://i.imgur.com/iyFXcDy.png",
     "quality": "Unknown",
-    "language": "en",
+    "language": "unknown",
     "active": true
   },
   {
-    "name": "IFC (1080p)",
-    "type": "Movies",
-    "url": "http://23.237.104.106:8080/USA_IFC/index.m3u8",
-    "img": "https://i.imgur.com/bQdkyF9.png",
+    "name": "NTD TV Canada",
+    "type": "General",
+    "url": "https://live.ntdtv.com/mllive860/playlist.m3u8",
+    "img": "https://i.imgur.com/iyFXcDy.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -1818,20 +1773,20 @@
     "active": true
   },
   {
-    "name": "Love Nature 4K (2160p) [Geo-blocked]",
-    "type": "Documentary",
-    "url": "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8",
-    "img": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
-    "quality": "2160p",
-    "language": "unknown",
-    "active": true
-  },
-  {
     "name": "Autentic History (1080p)",
     "type": "Documentary",
     "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8",
     "img": "https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png",
     "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "Love Nature 4K (2160p) [Geo-blocked]",
+    "type": "Documentary",
+    "url": "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8",
+    "img": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
+    "quality": "2160p",
     "language": "unknown",
     "active": true
   },
@@ -1845,12 +1800,12 @@
     "active": true
   },
   {
-    "name": "Planete+ Canada",
+    "name": "Love Nature HD (1080p)",
     "type": "Documentary",
-    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110",
-    "img": "https://i.imgur.com/xmwKS1g.png",
-    "quality": "Unknown",
-    "language": "fr",
+    "url": "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8",
+    "img": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
+    "quality": "1080p",
+    "language": "unknown",
     "active": true
   },
   {
@@ -1926,6 +1881,15 @@
     "active": true
   },
   {
+    "name": "CityNews Calgary (720p)",
+    "type": "News",
+    "url": "https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8",
+    "img": "https://m.media-amazon.com/images/I/51Icdznow+L.png",
+    "quality": "Unknown",
+    "language": "en",
+    "active": true
+  },
+  {
     "name": "CityNews Vancouver (720p)",
     "type": "News",
     "url": "https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8",
@@ -1944,28 +1908,10 @@
     "active": true
   },
   {
-    "name": "CityNews Calgary (720p)",
-    "type": "News",
-    "url": "https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8",
-    "img": "https://m.media-amazon.com/images/I/51Icdznow+L.png",
-    "quality": "Unknown",
-    "language": "en",
-    "active": true
-  },
-  {
     "name": "CBC News Network (1080p)",
     "type": "News",
     "url": "https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8",
     "img": "https://i.imgur.com/SjTdhvJ.png",
-    "quality": "Unknown",
-    "language": "en",
-    "active": true
-  },
-  {
-    "name": "Fox News Channel [Geo-blocked]",
-    "type": "News",
-    "url": "https://p14.usnlive.com/stream/foxnews.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png",
     "quality": "Unknown",
     "language": "en",
     "active": true
@@ -1989,10 +1935,10 @@
     "active": true
   },
   {
-    "name": "Hamdard TV (1080p)",
+    "name": "Fox News Channel [Geo-blocked]",
     "type": "News",
-    "url": "https://tv.hamdardtv.com/hamdard/index.m3u8",
-    "img": "https://i.ibb.co/JcD2xck/logo-hamda.png",
+    "url": "https://p14.usnlive.com/stream/foxnews.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png",
     "quality": "Unknown",
     "language": "en",
     "active": true
@@ -2007,10 +1953,28 @@
     "active": true
   },
   {
+    "name": "Hamdard TV (1080p)",
+    "type": "News",
+    "url": "https://tv.hamdardtv.com/hamdard/index.m3u8",
+    "img": "https://i.ibb.co/JcD2xck/logo-hamda.png",
+    "quality": "Unknown",
+    "language": "en",
+    "active": true
+  },
+  {
     "name": "Euronews",
     "type": "News",
-    "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/60d35bcaf1ff4a00078af0a6/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6ImQxZmNiMjVlLTkzZjktNDFlZC05YmFmLWYzY2Q5NjRiMzAyYyIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiI0ZWI4ZTQ4MC0wM2UwLTExZjItOWQyYy05MjcxNDM4ZDgxMDEiLCJjbGllbnRJUCI6IjE3Ni4zMS44NC4yNDkiLCJjaXR5IjoiUm91YmFpeCIsInBvc3RhbENvZGUiOiI1OTEwMCIsImNvdW50cnkiOiJGUiIsImRtYSI6MCwiYWN0aXZlUmVnaW9uIjoiRlIiLCJkZXZpY2VMYXQiOjUwLjY4OTk5ODYyNjcwODk4NCwiZGV2aWNlTG9uIjozLjE4MDAwMDA2Njc1NzIwMiwicHJlZmVycmVkTGFuZ3VhZ2UiOiJlbiIsImRldmljZVR5cGUiOiJ3ZWIiLCJkZXZpY2VWZXJzaW9uIjoiMTIyLjAuMCIsImRldmljZU1ha2UiOiJjaHJvbWUiLCJkZXZpY2VNb2RlbCI6IndlYiIsImFwcE5hbWUiOiJ3ZWIiLCJhcHBWZXJzaW9uIjoiOS4yMC4wLTg5MjU4MjkwMjY0ODM4NTE1ZTI2NGY1YjA1MWI3YzE2MDJhNTg0ODIiLCJjbGllbnRJRCI6IjU4MTdlMWJmLTAwMDctNDVkMy04YmQxLThjNDJmMDM2NDJjNSIsImNtQXVkaWVuY2VJRCI6IiIsImlzQ2xpZW50RE5UIjpmYWxzZSwidXNlcklEIjoiIiwibG9nTGV2ZWwiOiJERUZBVUxUIiwidGltZVpvbmUiOiJFdXJvcGUvUGFyaXMiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckFkU2Vzc2lvbkV2ZW50Ijp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifSwic3RpdGNoZXJIbHNOZ1ZsbCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJIbHNOZ1ZvZCI6eyJlbmFibGVkIjp0cnVlfX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiNTgxN2UxYmYtMDAwNy00NWQzLThiZDEtOGM0MmYwMzY0MmM1IiwiZndWY0lEMkNvcHBhIjoiNTgxN2UxYmYtMDAwNy00NWQzLThiZDEtOGM0MmYwMzY0MmM1IiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiI1ODE3ZTFiZi0wMDA3LTQ1ZDMtOGJkMS04YzQyZjAzNjQyYzUiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIiLCJfZndfM1BfVUlEIjoiIiwiZm1zX3J1bGVpZCI6IjEwMDEzLDEwMDE0LDEwMDE1LDEwMDIwLDEwMDIxLDEwMDIyLDEwMDAwLDEwMDA5LDEwMDE2LDEwMDIzLDEwMDI1In19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4NTg3MjMzMDIwLCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6RlI6TlRneE4yVXhZbVl0TURBd055MDBOV1F6TFRoaVpERXRPR00wTW1Zd016WTBNbU0xIiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODY3MzYzMywiaWF0IjoxNzk4NTg3MjMzLCJqdGkiOiI5ODFlNDViNS05NjAzLTRjNDYtOWQ0Yi1jZmVmMzllM2MxNzIifQ.nuwdwFLQj6D9ubMN6fGsR6AQZoYm4H2gY9LfSqj2nAI&includeExtendedEvents=true",
+    "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/60d35bcaf1ff4a00078af0a6/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjJjOTdmNTgzLWFiNGItNDA5My1iZTNjLTg5MTJmYjgyOGRiYiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJhN2MwNmNkYS0wNDlmLTExZjItOGZiNC1iZTFhMWE3NzI5MDYiLCJjbGllbnRJUCI6IjE3Ni4zMS44NC4yNDkiLCJjaXR5IjoiUm91YmFpeCIsInBvc3RhbENvZGUiOiI1OTEwMCIsImNvdW50cnkiOiJGUiIsImRtYSI6MCwiYWN0aXZlUmVnaW9uIjoiRlIiLCJkZXZpY2VMYXQiOjUwLjY4OTk5ODYyNjcwODk4NCwiZGV2aWNlTG9uIjozLjE4MDAwMDA2Njc1NzIwMiwicHJlZmVycmVkTGFuZ3VhZ2UiOiJlbiIsImRldmljZVR5cGUiOiJ3ZWIiLCJkZXZpY2VWZXJzaW9uIjoiMTIyLjAuMCIsImRldmljZU1ha2UiOiJjaHJvbWUiLCJkZXZpY2VNb2RlbCI6IndlYiIsImFwcE5hbWUiOiJ3ZWIiLCJhcHBWZXJzaW9uIjoiOS4yMC4wLTg5MjU4MjkwMjY0ODM4NTE1ZTI2NGY1YjA1MWI3YzE2MDJhNTg0ODIiLCJjbGllbnRJRCI6IjFjNDhkMTdlLTViMTItNDJmMi1hNjg1LTAwNjk3NDNiMTkzZCIsImNtQXVkaWVuY2VJRCI6IiIsImlzQ2xpZW50RE5UIjpmYWxzZSwidXNlcklEIjoiIiwibG9nTGV2ZWwiOiJERUZBVUxUIiwidGltZVpvbmUiOiJFdXJvcGUvUGFyaXMiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckFkU2Vzc2lvbkV2ZW50Ijp7ImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifSwic3RpdGNoZXJIbHNOZ1ZsbCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJIbHNOZ1ZvZCI6eyJlbmFibGVkIjp0cnVlfX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiMWM0OGQxN2UtNWIxMi00MmYyLWE2ODUtMDA2OTc0M2IxOTNkIiwiZndWY0lEMkNvcHBhIjoiMWM0OGQxN2UtNWIxMi00MmYyLWE2ODUtMDA2OTc0M2IxOTNkIiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiIxYzQ4ZDE3ZS01YjEyLTQyZjItYTY4NS0wMDY5NzQzYjE5M2QiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIiLCJfZndfM1BfVUlEIjoiIiwiZm1zX3J1bGVpZCI6IjEwMDA5LDEwMDIzLDEwMDEzLDEwMDE0LDEwMDE2LDEwMDE1LDEwMDIwLDEwMDIxLDEwMDIyLDEwMDI1LDEwMDAwIn19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4NjY5NDE2MjYyLCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6RlI6TVdNME9HUXhOMlV0TldJeE1pMDBNbVl5TFdFMk9EVXRNREEyT1RjME0ySXhPVE5rIiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODc1NTgxNiwiaWF0IjoxNzk4NjY5NDE2LCJqdGkiOiJlZmE5M2MwZi0wZmJhLTRkN2YtYmIwZS0yMjljMGRjY2U2MzAifQ.zWRMZ0e14PeflAXOfUAgN4evmoPaZlcN26LA3fiEnfk&includeExtendedEvents=true",
     "img": "https://images.pluto.tv/channels/60d35bcaf1ff4a00078af0a6/colorLogoPNG.png",
+    "quality": "Unknown",
+    "language": "en",
+    "active": true
+  },
+  {
+    "name": "Euronews Deutsch [Geo-blocked]",
+    "type": "News",
+    "url": "https://jmp2.uk/plex-6430aa45fc3be5947780904e-6245efe9f137de43897ea1ae.m3u8",
+    "img": "https://provider-static.plex.tv/epg/cms/production/f4d271ea-6f09-46e0-910c-c052a63c3287/Plex-WURL_Euronews-Logos_DE_-_astrid_collomb.png",
     "quality": "Unknown",
     "language": "en",
     "active": true
@@ -2025,6 +1989,15 @@
     "active": true
   },
   {
+    "name": "Euronews Italiano [Geo-blocked]",
+    "type": "News",
+    "url": "https://jmp2.uk/plex-6430aa45fc3be5947780904e-6245f13093b402a3d1097789.m3u8",
+    "img": "https://provider-static.plex.tv/epg/cms/production/c3f285d3-0411-496b-9cee-9244c21e106c/Plex-WURL_Euronews-Logos_IT_-_astrid_collomb.png",
+    "quality": "Unknown",
+    "language": "en",
+    "active": true
+  },
+  {
     "name": "RT France (1080p) [Geo-blocked]",
     "type": "News",
     "url": "https://rt-fra.rttv.com/dvr/rtfrance/playlist.m3u8",
@@ -2034,10 +2007,10 @@
     "active": true
   },
   {
-    "name": "USA TODAY",
+    "name": "Yahoo Finance",
     "type": "News",
-    "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-60df3e18541143002f3b8607.m3u8?X-Plex-Token=WkasJexoCKqpsi-Cwvbm",
-    "img": "https://provider-static.plex.tv/epg/cms/production/ae42c76a-809f-465b-aed8-cfdc8e33a04b/usatoday_logo_light.png",
+    "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-5f170f01b898490041b49dd1.m3u8?X-Plex-Token=fXtHY37sN738sB91AjNg",
+    "img": "https://provider-static.plex.tv/epg/images/ott_channels/logos/yahoo-finance.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -2052,20 +2025,20 @@
     "active": true
   },
   {
-    "name": "Stingray iConcerts HD",
-    "type": "Music",
-    "url": "https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8",
-    "img": "https://i.imgur.com/GKc7RFz.png",
-    "quality": "1080p",
-    "language": "unknown",
-    "active": true
-  },
-  {
     "name": "Movie Music by Stingray (1080p)",
     "type": "Music",
     "url": "https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8",
     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s",
     "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "Stingray iConcerts HD",
+    "type": "Music",
+    "url": "https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8",
+    "img": "https://i.imgur.com/GKc7RFz.png",
+    "quality": "1080p",
     "language": "unknown",
     "active": true
   },
@@ -2088,12 +2061,12 @@
     "active": true
   },
   {
-    "name": "MTV Spankin' New CA (1080p)",
+    "name": "Stingray Cityscapes (1080p)",
     "type": "Music",
-    "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/6541010f770cf1000866be98/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6ImQxZmNiMjVlLTkzZjktNDFlZC05YmFmLWYzY2Q5NjRiMzAyYyIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiIwZmVjMzZkMi0wM2M3LTExZjItODc5Ny1jMjZhZjZjODkyMWEiLCJjbGllbnRJUCI6IjE5Mi4yMDYuMTUxLjEzMSIsImNpdHkiOiJUb3JvbnRvIiwicG9zdGFsQ29kZSI6Im01diAwczgiLCJjb3VudHJ5IjoiQ0EiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IkNBIiwiZGV2aWNlTGF0Ijo0My42NTAwMDE1MjU4Nzg5MDYsImRldmljZUxvbiI6LTc5LjM3OTk5NzI1MzQxNzk3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiZWMwNWQ1NWMtNTYzZi00Y2VmLTlhNzYtMTVhNjdhYWE5YWNhIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvVG9yb250byIsInNlcnZlclNpZGVBZHMiOmZhbHNlLCJlMmVCZWFjb25zIjpmYWxzZSwiZmVhdHVyZXMiOnsibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6ImVjMDVkNTVjLTU2M2YtNGNlZi05YTc2LTE1YTY3YWFhOWFjYSIsImZ3VmNJRDJDb3BwYSI6ImVjMDVkNTVjLTU2M2YtNGNlZi05YTc2LTE1YTY3YWFhOWFjYSIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiZWMwNWQ1NWMtNTYzZi00Y2VmLTlhNzYtMTVhNjdhYWE5YWNhIiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiMTA0NSwxMDM1LDEwMTUiLCJfZndfM1BfVUlEIjoiSURMOkFub08ycjluenNieFpOWDh3QjBJZjRYVVBMVktfbzZXakR4N0N6QW1JZ1hPWjVUMjVFZERWRFEyMXJ5Xzdpck5WSDFYcnBQM1hFd2dtVm91MV9YVnJZa3pwWWZfN2xBMExLcTBIbzJ1QWxjY01Ha3hOU2I1cWF1dXNvLUhIbUdhenVoSS1GTjdfaTdaU25zbFVMMHZ0OElQeGJZMUpkSUlLRWVYTWM2V1ZMb1kyYWZzZmQzYWVaQmFNTHg1OTdYZzQ5ZWVBMUZKTmF3NzhGbVY0NnM0Q0t0QXJnSE5UUVotWnlDamhpM0RDY0xpTERKSTQxWlcwRUV4NS1NRGI4OXN6UFNCSTJadDJvYm5mMnlndEJuSThZUzRudkFwTHBLdEpNMXBmbHNqdENKQlpWaVVPTXFEalNMUG01UEl1RUgxNl9LR0VTQ0xYQUF0RlRrV2ZiUERhTkpIVFRwSVNGblRqbFVyMnJBU3pBLGNvbm5lY3RpZDpWYkRhSEJMUDRtZDJhVWlZUU1sdG9LdDFrVmZDci1CMU0yaEZDTzAyaXZlZUpyNklaazNjcGNsa3dsbU5ObVo3MWF4QkZGNGh2U19kQXZwcEhKZmFVdyxVSUQyOkE0QUFBRk5BaUw3TnBYTnI2bndvX3NCbl9xLWxxRWM1WmY5ajZFdGhMeUxCTGY1dHIzNHBLMEExc2FZaVcyNWkzYjdPaS1fQS1mTTNEM01SNURsNXJfYldidGtVNnJLbWRBcms1ZGZ4ck1vQTMzZnRSUlNUcWw0cmp3T3pzSmtGTGM0eVoxcDdCZGhaSjUxODNQZ19GRVBqOGduTmhhV2t1Y1pEdGtIaFhORFVlbWdVWm05V3BaVjFOZUNyTk5pVURvLVQyZks0VGdNYzRxNzRsMjNiN0Z0dnpnIiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDA5In19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4NTc2MzkwMjQyLCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6Q0E6WldNd05XUTFOV010TlRZelppMDBZMlZtTFRsaE56WXRNVFZoTmpkaFlXRTVZV05oIiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODY2Mjc5MCwiaWF0IjoxNzk4NTc2MzkwLCJqdGkiOiJmMTRlNGQyZC1mYTYxLTQyZDEtYjdjZC0zNzZmNjBmZjJhYmYifQ.IX5d0Y49c3u7OlJZqtf9CiMZeHPG_n5L3Di3_Q6SidY&includeExtendedEvents=true",
-    "img": "https://images.pluto.tv/channels/6541010f770cf1000866be98/colorLogoPNG.png",
+    "url": "https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZlXPCl4ze9lr2DnadYazKxuyyEEWmgO1O1Q&s",
     "quality": "Unknown",
-    "language": "en",
+    "language": "unknown",
     "active": true
   },
   {
@@ -2124,15 +2097,6 @@
     "active": true
   },
   {
-    "name": "Stingray Cozy Cafe (1080p)",
-    "type": "Music",
-    "url": "https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8",
-    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-PtqqxxfI0SgHcNO5YJqxdufqnVtPFwpDvQ&s",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
     "name": "Stingray Easy Listening (1080p)",
     "type": "Music",
     "url": "https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8",
@@ -2142,10 +2106,10 @@
     "active": true
   },
   {
-    "name": "Stingray Cityscapes (1080p)",
+    "name": "Stingray Cozy Cafe (1080p)",
     "type": "Music",
-    "url": "https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8",
-    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZlXPCl4ze9lr2DnadYazKxuyyEEWmgO1O1Q&s",
+    "url": "https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-PtqqxxfI0SgHcNO5YJqxdufqnVtPFwpDvQ&s",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -2178,28 +2142,10 @@
     "active": true
   },
   {
-    "name": "MTV Biggest Pop CA (1080p)",
-    "type": "Music",
-    "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/65410176770cf1000866bf31/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6Ijc5MTk3MDkyLTNmODQtNDE5Yi1iYTcyLThiNjg5YTAyYzI2MSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJjZjU3YmI5ZC0wMzgyLTExZjItODM1Ni05YWVmNTliODFkNTciLCJjbGllbnRJUCI6IjE4MS4yMDAuMTM4LjI0MCIsImNpdHkiOiJUb3JvbnRvIiwicG9zdGFsQ29kZSI6Im01YSAwYTEiLCJjb3VudHJ5IjoiQ0EiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IkNBIiwiZGV2aWNlTGF0Ijo0My42NTk5OTk4NDc0MTIxMSwiZGV2aWNlTG9uIjotNzkuMzYwMDAwNjEwMzUxNTYsInByZWZlcnJlZExhbmd1YWdlIjoiZW4iLCJkZXZpY2VUeXBlIjoid2ViIiwiZGV2aWNlVmVyc2lvbiI6IjEyMi4wLjAiLCJkZXZpY2VNYWtlIjoiY2hyb21lIiwiZGV2aWNlTW9kZWwiOiJ3ZWIiLCJhcHBOYW1lIjoid2ViIiwiYXBwVmVyc2lvbiI6IjkuMjAuMC04OTI1ODI5MDI2NDgzODUxNWUyNjRmNWIwNTFiN2MxNjAyYTU4NDgyIiwiY2xpZW50SUQiOiJkY2YwZGI4MS03MGI3LTQ1NzItYWJhNS1iOGRiNThlZWJmNDIiLCJjbUF1ZGllbmNlSUQiOiIiLCJpc0NsaWVudEROVCI6ZmFsc2UsInVzZXJJRCI6IiIsImxvZ0xldmVsIjoiREVGQVVMVCIsInRpbWVab25lIjoiQW1lcmljYS9Ub3JvbnRvIiwic2VydmVyU2lkZUFkcyI6ZmFsc2UsImUyZUJlYWNvbnMiOmZhbHNlLCJmZWF0dXJlcyI6eyJtdWx0aVBvZEFkcyI6eyJjb2hvcnQiOiIiLCJlbmFibGVkIjp0cnVlfSwic2VhcmNoQVBJIjp7InF1ZXJ5VmVyc2lvbiI6Imh5YnJpZCJ9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifSwic3RpdGNoZXJIbHNOZ1ZsbCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJIbHNOZ1ZvZCI6eyJlbmFibGVkIjp0cnVlfX0sImZtc1BhcmFtcyI6eyJmd1ZjSUQyIjoiZGNmMGRiODEtNzBiNy00NTcyLWFiYTUtYjhkYjU4ZWViZjQyIiwiZndWY0lEMkNvcHBhIjoiZGNmMGRiODEtNzBiNy00NTcyLWFiYTUtYjhkYjU4ZWViZjQyIiwiY3VzdG9tUGFyYW1zIjp7ImZtc19saXZlcmFtcF9pZGwiOiIiLCJmbXNfZW1haWxoYXNoIjoiIiwiZm1zX3N1YnNjcmliZXJpZCI6IiIsImZtc19pZmEiOiIiLCJmbXNfaWRmdiI6IiIsImZtc191c2VyaWQiOiJkY2YwZGI4MS03MGI3LTQ1NzItYWJhNS1iOGRiNThlZWJmNDIiLCJmbXNfdmNpZDJ0eXBlIjoidXNlcmlkIiwiZm1zX3JhbXBfaWQiOiIiLCJmbXNfaGhfcmFtcF9pZCI6IiIsImZtc19iaWRpZHR5cGUiOiIiLCJfZndfM1BfVUlEIjoiIiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDA5In19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4NTQ3MDc2MTE3LCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6Q0E6WkdObU1HUmlPREV0TnpCaU55MDBOVGN5TFdGaVlUVXRZamhrWWpVNFpXVmlaalF5IiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODYzMzQ3NiwiaWF0IjoxNzk4NTQ3MDc2LCJqdGkiOiIwMDgwYTkyYy0wZDkyLTQwYzEtYjhkYS1hYWI5OWE3NjY5ZjgifQ.kRLtYEyn8fMuCwnkR5gSPuT3ABTMrDVlFqNEdh00h2M&includeExtendedEvents=true",
-    "img": "https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png",
-    "quality": "Unknown",
-    "language": "en",
-    "active": true
-  },
-  {
     "name": "Stingray Holiday Hits (1080p)",
     "type": "Music",
     "url": "https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8",
     "img": "https://i.imgur.com/4xVVKH8.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Stingray Hot Country (1080p)",
-    "type": "Music",
-    "url": "https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8",
-    "img": "https://i.imgur.com/PZhxyIT.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -2214,10 +2160,10 @@
     "active": true
   },
   {
-    "name": "Stingray Jukebox Oldies (1080p)",
+    "name": "Stingray Hot Country (1080p)",
     "type": "Music",
-    "url": "https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
+    "url": "https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8",
+    "img": "https://i.imgur.com/PZhxyIT.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -2250,6 +2196,15 @@
     "active": true
   },
   {
+    "name": "Stingray Jukebox Oldies (1080p)",
+    "type": "Music",
+    "url": "https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
     "name": "Stingray Pop Adult (1080p)",
     "type": "Music",
     "url": "https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8",
@@ -2268,10 +2223,10 @@
     "active": true
   },
   {
-    "name": "Stingray Soul Storm (1080p)",
+    "name": "Stingray Smooth Jazz (1080p)",
     "type": "Music",
-    "url": "https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8",
-    "img": "https://i.imgur.com/dU1KC3f.png",
+    "url": "https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8",
+    "img": "https://i.imgur.com/h1DsOzH.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -2286,10 +2241,19 @@
     "active": true
   },
   {
-    "name": "Stingray Smooth Jazz (1080p)",
+    "name": "Stingray Soul Storm (1080p)",
     "type": "Music",
-    "url": "https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8",
-    "img": "https://i.imgur.com/h1DsOzH.png",
+    "url": "https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8",
+    "img": "https://i.imgur.com/dU1KC3f.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "Stingray Stargaze (1080p)",
+    "type": "Music",
+    "url": "https://aka-live1050.delivery.roku.com/e315a33c-9101-4e32-b6ee-34fdc2988e17/t2-origin/out/v1/live.m3u8",
+    "img": "https://www.stingray.com/wp-content/uploads/2026/01/stargaze_logo_200x98.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -2322,82 +2286,10 @@
     "active": true
   },
   {
-    "name": "Stingray Stargaze (1080p)",
-    "type": "Music",
-    "url": "https://aka-live1050.delivery.roku.com/e315a33c-9101-4e32-b6ee-34fdc2988e17/t2-origin/out/v1/live.m3u8",
-    "img": "https://www.stingray.com/wp-content/uploads/2026/01/stargaze_logo_200x98.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Alternative",
-    "type": "Music",
-    "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-62efbb8652f7d73061eec498.m3u8?X-Plex-Token=WkasJexoCKqpsi-Cwvbm",
-    "img": "https://provider-static.plex.tv/epg/cms/production/bf09a995-48fe-45f6-abb3-56b442494c12/Rock_alternatives_Rdx.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Yo! MTV CA (1080p)",
-    "type": "Music",
-    "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/654102ed770cf1000866c307/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6ImQxZmNiMjVlLTkzZjktNDFlZC05YmFmLWYzY2Q5NjRiMzAyYyIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJhMzk2M2M5Mi0wMzliLTExZjItYWE0Yy0wNjQxODdiMjg4MDMiLCJjbGllbnRJUCI6IjE5Mi4yMDYuMTUxLjEzMSIsImNpdHkiOiJUb3JvbnRvIiwicG9zdGFsQ29kZSI6Im01diAwczgiLCJjb3VudHJ5IjoiQ0EiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IkNBIiwiZGV2aWNlTGF0Ijo0My42NTAwMDE1MjU4Nzg5MDYsImRldmljZUxvbiI6LTc5LjM3OTk5NzI1MzQxNzk3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiYmU2OTQyYTktYzg4Mi00ZjlhLTgzMTAtMzJhMmVkMDllNDc0IiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvVG9yb250byIsInNlcnZlclNpZGVBZHMiOmZhbHNlLCJlMmVCZWFjb25zIjpmYWxzZSwiZmVhdHVyZXMiOnsibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJBZFNlc3Npb25FdmVudCI6eyJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6ImJlNjk0MmE5LWM4ODItNGY5YS04MzEwLTMyYTJlZDA5ZTQ3NCIsImZ3VmNJRDJDb3BwYSI6ImJlNjk0MmE5LWM4ODItNGY5YS04MzEwLTMyYTJlZDA5ZTQ3NCIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiYmU2OTQyYTktYzg4Mi00ZjlhLTgzMTAtMzJhMmVkMDllNDc0IiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiMTA0NSwxMDM1LDEwMTUiLCJfZndfM1BfVUlEIjoiSURMOkFub08ycjluenNieFpOWDh3QjBJZjRYVVBMVktfbzZXakR4N0N6QW1JZ1hPWjVUMjVFZERWRFEyMXJ5Xzdpck5WSDFYcnBQM1hFd2dtVm91MV9YVnJZa3pwWWZfN2xBMExLcTBIbzJ1QWxjY01Ha3hOU2I1cWF1dXNvLUhIbUdhenVoSS1GTjdfaTdaU25zbFVMMHZ0OElQeGJZMUpkSUlLRWVYTWM2V1ZMb1kyYWZzZmQzYWVaQmFNTHg1OTdYZzQ5ZWVBMUZKTmF3NzhGbVY0NnM0Q0t0QXJnSE5UUVotWnlDamhpM0RDY0xpTERKSTQxWlcwRUV4NS1NRGI4OXN6UFNCSTJadDJvYm5mMnlndEJuSThZUzRudkFwTHBLdEpNMXBmbHNqdENKQlpWaVVPTXFEalNMUG01UEl1RUgxNl9LR0VTQ0xYQUF0RlRrV2ZiUERhTkpIVFRwSVNGblRqbFVyMnJBU3pBLGNvbm5lY3RpZDpWYkRhSEJMUDRtZDJhVWlZUU1sdG9LdDFrVmZDci1CMU0yaEZDTzAyaXZlZUpyNklaazNjcGNsa3dsbU5ObVo3MWF4QkZGNGh2U19kQXZwcEhKZmFVdyxVSUQyOkE0QUFBRk5BaUw3TnBYTnI2bndvX3NCbl9xLWxxRWM1WmY5ajZFdGhMeUxCTGY1dHIzNHBLMEExc2FZaVcyNWkzYjdPaS1fQS1mTTNEM01SNURsNXJfYldidGtVNnJLbWRBcms1ZGZ4ck1vQTMzZnRSUlNUcWw0cmp3T3pzSmtGTGM0eVoxcDdCZGhaSjUxODNQZ19GRVBqOGduTmhhV2t1Y1pEdGtIaFhORFVlbWdVWm05V3BaVjFOZUNyTk5pVURvLVQyZks0VGdNYzRxNzRsMjNiN0Z0dnpnIiwiZm1zX3J1bGVpZCI6IjEwMDAwLDEwMDA5In19LCJzZXNzaW9uU3RhcnRUaW1lIjoxNzk4NTU3NzQwMTI1LCJpc3MiOiJib290LnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6Q0E6WW1VMk9UUXlZVGt0WXpnNE1pMDBaamxoTFRnek1UQXRNekpoTW1Wa01EbGxORGMwIiwiYXVkIjoiKi5wbHV0by50diIsImV4cCI6MTc5ODY0NDE0MCwiaWF0IjoxNzk4NTU3NzQwLCJqdGkiOiI1YzhiZmNlYS04MTU4LTQxNDYtOWI3MS1iZWY4MDcyMzEyNjkifQ.M6qcnZ2xFcaThsHmiGO4goP42GCQUjAzAPr0Fr9JY9g&includeExtendedEvents=true",
-    "img": "https://images.pluto.tv/channels/654102ed770cf1000866c307/colorLogoPNG.png",
-    "quality": "Unknown",
-    "language": "en",
-    "active": true
-  },
-  {
-    "name": "Classic Rock",
-    "type": "Music",
-    "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-61aaa0cc784a2161d3caf7ff.m3u8?X-Plex-Token=WkasJexoCKqpsi-Cwvbm",
-    "img": "https://provider-static.plex.tv/epg/cms/production/393a107b-669d-4e64-9b1f-6fc06e5b858b/Classic_ROCK.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Easy Listening",
-    "type": "Music",
-    "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-62ee76b5271f393d2d9f709a.m3u8?X-Plex-Token=WkasJexoCKqpsi-Cwvbm",
-    "img": "https://provider-static.plex.tv/epg/cms/production/9300cb7f-9eef-4e0f-b0d3-d7469da72cda/EASY_LISTENING.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Flashback 70s",
-    "type": "Music",
-    "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-62f15810a3ffe928ef806c75.m3u8?X-Plex-Token=WkasJexoCKqpsi-Cwvbm",
-    "img": "https://provider-static.plex.tv/epg/cms/production/32c9c7ca-8544-4434-92c5-9a5dd9577746/flashback_70srdx.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Pop Adult",
-    "type": "Music",
-    "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-62ee7992271f393d2d9f709c.m3u8?X-Plex-Token=WkasJexoCKqpsi-Cwvbm",
-    "img": "https://provider-static.plex.tv/epg/cms/production/050c6ca4-f732-4d97-aa14-0ed9fe3d2d36/pop_adult.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Hit List",
-    "type": "Music",
-    "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-61aaa014784a2161d3caf7fd.m3u8?X-Plex-Token=WkasJexoCKqpsi-Cwvbm",
-    "img": "https://provider-static.plex.tv/epg/cms/production/d6d559f3-6a3d-4ce0-839e-55681e4a7928/Hit_List.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Nothin' But 90s",
-    "type": "Music",
-    "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-62f13eeded056a1db9ef3d54.m3u8?X-Plex-Token=WkasJexoCKqpsi-Cwvbm",
-    "img": "https://provider-static.plex.tv/epg/cms/production/d5318898-f807-4c7f-b2b4-c4173aaae1ea/Nothin_But_90s.png",
+    "name": "Mr Bean Animated (1080p)",
+    "type": "Animation;Kids",
+    "url": "https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8",
+    "img": "https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -2421,12 +2313,12 @@
     "active": true
   },
   {
-    "name": "Mr Bean Animated (1080p)",
-    "type": "Animation;Kids",
-    "url": "https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8",
-    "img": "https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png",
-    "quality": "Unknown",
-    "language": "unknown",
+    "name": "Outdoor Channel HD (720p)",
+    "type": "Outdoor",
+    "url": "http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8",
+    "img": "https://i.imgur.com/Kh4MWaY.png",
+    "quality": "1080p",
+    "language": "en",
     "active": true
   },
   {
@@ -2435,15 +2327,6 @@
     "url": "https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a7/Wild_TV_logo_2020.png/960px-Wild_TV_logo_2020.png",
     "quality": "Unknown",
-    "language": "en",
-    "active": true
-  },
-  {
-    "name": "Outdoor Channel HD (720p)",
-    "type": "Outdoor",
-    "url": "http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8",
-    "img": "https://i.imgur.com/Kh4MWaY.png",
-    "quality": "1080p",
     "language": "en",
     "active": true
   },
@@ -2484,12 +2367,12 @@
     "active": true
   },
   {
-    "name": "TVE Internacional America",
-    "type": "General;Public",
-    "url": "http://116.121.59.72:9981/stream/channel/75f703b52ec2465e4ed2934b98f0f77a",
-    "img": "https://i.ibb.co/RpKLCMvp/tve.png",
+    "name": "ZenLIFE by Stingray (1080p)",
+    "type": "Relax",
+    "url": "https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master.m3u8",
+    "img": "https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg",
     "quality": "Unknown",
-    "language": "en",
+    "language": "unknown",
     "active": true
   },
   {
@@ -2502,12 +2385,12 @@
     "active": true
   },
   {
-    "name": "ZenLIFE by Stingray (1080p)",
-    "type": "Relax",
-    "url": "https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master.m3u8",
-    "img": "https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg",
+    "name": "TVE Internacional America",
+    "type": "General;Public",
+    "url": "http://116.121.59.72:9981/stream/channel/75f703b52ec2465e4ed2934b98f0f77a",
+    "img": "https://i.ibb.co/RpKLCMvp/tve.png",
     "quality": "Unknown",
-    "language": "unknown",
+    "language": "en",
     "active": true
   },
   {
@@ -2529,6 +2412,15 @@
     "active": true
   },
   {
+    "name": "CGTN Français (1080p)",
+    "type": "Uncategorized",
+    "url": "https://amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv/cgtn-fr-rakuten/playlist.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png",
+    "quality": "Unknown",
+    "language": "fr",
+    "active": true
+  },
+  {
     "name": "Beyblade (1080p)",
     "type": "Uncategorized",
     "url": "https://amg01796-amg01796c6-rakuten-fr-5334.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-beybladefr-rakutenfr/playlist.m3u8",
@@ -2547,27 +2439,18 @@
     "active": true
   },
   {
-    "name": "CGTN Français (1080p)",
+    "name": "FilmRise Binge Watch France (720p)",
     "type": "Uncategorized",
-    "url": "https://amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv/cgtn-fr-rakuten/playlist.m3u8",
-    "img": "https://buddytv.netlify.app/img/no-logo.png",
-    "quality": "Unknown",
-    "language": "fr",
-    "active": true
-  },
-  {
-    "name": "Enquetes de Choc (1080p)",
-    "type": "Uncategorized",
-    "url": "https://fastmedia-enquetesdechoc-rakuten.amagi.tv/playlist.m3u8",
+    "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883021",
     "img": "https://buddytv.netlify.app/img/no-logo.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
   },
   {
-    "name": "FilmRise Binge Watch France (720p)",
+    "name": "Enquetes de Choc (1080p)",
     "type": "Uncategorized",
-    "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883021",
+    "url": "https://fastmedia-enquetesdechoc-rakuten.amagi.tv/playlist.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png",
     "quality": "Unknown",
     "language": "unknown",
@@ -2628,15 +2511,6 @@
     "active": true
   },
   {
-    "name": "INA Ardivision (1080p)",
-    "type": "Uncategorized",
-    "url": "https://fast-rakuten.okast.tv/channels/34d82f76-b51f-4bf5-9b35-769fb5904e79/a4226699-b685-4f5d-9cb6-2a6cac14c377/media_.m3u8?bpkio_sessionid=10b1a156c193-66fe7d44-95f6-41bc-ba45-0a410a3484a1&bpkio_serviceid=fa2e8c4385712f9a3b579747e448699c&category=all",
-    "img": "https://buddytv.netlify.app/img/no-logo.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
     "name": "ITV Un Village Français (1080p)",
     "type": "Uncategorized",
     "url": "https://amg00654-itv-amg00654c32-rakuten-fr-6134.playouts.now.amagi.tv/playlist/amg00654-itvstudiosfast-unvillagesfrancais-rakutenfr/playlist.m3u8",
@@ -2646,9 +2520,9 @@
     "active": true
   },
   {
-    "name": "Les Anges (1080p)",
+    "name": "INA Ardivision (1080p)",
     "type": "Uncategorized",
-    "url": "https://amg02393-awpg-amg02393c5-rakuten-uk-2463.playouts.now.amagi.tv/playlist/amg02393-awpg-lesanges-rakutenuk/playlist.m3u8",
+    "url": "https://fast-rakuten.okast.tv/channels/34d82f76-b51f-4bf5-9b35-769fb5904e79/a4226699-b685-4f5d-9cb6-2a6cac14c377/media_.m3u8?bpkio_sessionid=10d1d224d225-30e54db2-6bf1-417c-a879-e7b8e49e7d49&bpkio_serviceid=fa2e8c4385712f9a3b579747e448699c&category=all",
     "img": "https://buddytv.netlify.app/img/no-logo.png",
     "quality": "Unknown",
     "language": "unknown",
@@ -2661,6 +2535,15 @@
     "img": "https://buddytv.netlify.app/img/no-logo.png",
     "quality": "Unknown",
     "language": "en",
+    "active": true
+  },
+  {
+    "name": "Les Anges (1080p)",
+    "type": "Uncategorized",
+    "url": "https://amg02393-awpg-amg02393c5-rakuten-uk-2463.playouts.now.amagi.tv/playlist/amg02393-awpg-lesanges-rakutenuk/playlist.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png",
+    "quality": "Unknown",
+    "language": "unknown",
     "active": true
   },
   {
@@ -2682,21 +2565,21 @@
     "active": true
   },
   {
-    "name": "NewsWorld (1080p)",
-    "type": "Uncategorized",
-    "url": "https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8",
-    "img": "https://buddytv.netlify.app/img/no-logo.png",
-    "quality": "Unknown",
-    "language": "en",
-    "active": true
-  },
-  {
     "name": "Nature Time France (1080p)",
     "type": "Uncategorized",
     "url": "https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png",
     "quality": "Unknown",
     "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "NewsWorld (1080p)",
+    "type": "Uncategorized",
+    "url": "https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png",
+    "quality": "Unknown",
+    "language": "en",
     "active": true
   },
   {
@@ -2727,12 +2610,12 @@
     "active": true
   },
   {
-    "name": "Qwest TV (1080p)",
+    "name": "Revry Europe (Frequency backend) (720p)",
     "type": "Uncategorized",
-    "url": "https://rakutenaa-qwestjazz-rakuten-7enhv.amagi.tv/playlist/rakutenAA-qwestjazz-rakuten/playlist.m3u8",
+    "url": "https://03e7e5beea1d42fea576037d67f531eb.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_Revry/playlist.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png",
     "quality": "Unknown",
-    "language": "en",
+    "language": "unknown",
     "active": true
   },
   {
@@ -2742,15 +2625,6 @@
     "img": "https://buddytv.netlify.app/img/no-logo.png",
     "quality": "Unknown",
     "language": "en",
-    "active": true
-  },
-  {
-    "name": "Revry Europe (Frequency backend) (720p)",
-    "type": "Uncategorized",
-    "url": "https://03e7e5beea1d42fea576037d67f531eb.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_Revry/playlist.m3u8",
-    "img": "https://buddytv.netlify.app/img/no-logo.png",
-    "quality": "Unknown",
-    "language": "unknown",
     "active": true
   },
   {
@@ -2766,6 +2640,33 @@
     "name": "Travelxp France (720p)",
     "type": "Uncategorized",
     "url": "https://travelxp-travelxp-4-fr.rakuten.wurl.tv/playlist.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "Qwest TV (1080p)",
+    "type": "Uncategorized",
+    "url": "https://rakutenaa-qwestjazz-rakuten-7enhv.amagi.tv/playlist/rakutenAA-qwestjazz-rakuten/playlist.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png",
+    "quality": "Unknown",
+    "language": "en",
+    "active": true
+  },
+  {
+    "name": "Vogue Europe (720p)",
+    "type": "Uncategorized",
+    "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883060",
+    "img": "https://buddytv.netlify.app/img/no-logo.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "Wasabi la chaîne anime (1080p)",
+    "type": "Uncategorized",
+    "url": "https://amg01796-amg01796c3-rakuten-uk-2555.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-wasabii-rakutenuk/playlist.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png",
     "quality": "Unknown",
     "language": "unknown",
@@ -2790,33 +2691,6 @@
     "active": true
   },
   {
-    "name": "Wasabi la chaîne anime (1080p)",
-    "type": "Uncategorized",
-    "url": "https://amg01796-amg01796c3-rakuten-uk-2555.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-wasabii-rakutenuk/playlist.m3u8",
-    "img": "https://buddytv.netlify.app/img/no-logo.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Vogue Europe (720p)",
-    "type": "Uncategorized",
-    "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883060",
-    "img": "https://buddytv.netlify.app/img/no-logo.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Y'a Que La Vérité Qui Compte La Chaîne (1080p)",
-    "type": "Uncategorized",
-    "url": "https://rakutenaa-fastmedia-yaquelaverite-rakuten-81p2x.amagi.tv/playlist/rakutenAA-fastmedia-yaquelaverite-rakuten/playlist.m3u8",
-    "img": "https://buddytv.netlify.app/img/no-logo.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
     "name": "Zylo Fréquence Novelas (1080p)",
     "type": "Uncategorized",
     "url": "https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8",
@@ -2829,6 +2703,15 @@
     "name": "Zylo Emotion' L (1080p)",
     "type": "Uncategorized",
     "url": "https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "Y'a Que La Vérité Qui Compte La Chaîne (1080p)",
+    "type": "Uncategorized",
+    "url": "https://rakutenaa-fastmedia-yaquelaverite-rakuten-81p2x.amagi.tv/playlist/rakutenAA-fastmedia-yaquelaverite-rakuten/playlist.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png",
     "quality": "Unknown",
     "language": "unknown",
@@ -2853,30 +2736,12 @@
     "active": true
   },
   {
-    "name": "Cannes Lérins TV (1080p)",
-    "type": "Uncategorized",
-    "url": "https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8?checkedby:iptvcat.com",
-    "img": "",
-    "quality": "Unknown",
-    "language": "en",
-    "active": true
-  },
-  {
     "name": "France 24 French (720p)",
     "type": "Uncategorized",
     "url": "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_2300.m3u8?checkedby:iptvcat.com",
     "img": "",
     "quality": "Unknown",
     "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Brionnais TV (720p)",
-    "type": "Uncategorized",
-    "url": "https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8?checkedby:iptvcat.com",
-    "img": "",
-    "quality": "Unknown",
-    "language": "en",
     "active": true
   },
   {
@@ -2898,12 +2763,39 @@
     "active": true
   },
   {
+    "name": "Cannes Lérins TV (1080p)",
+    "type": "Uncategorized",
+    "url": "https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8?checkedby:iptvcat.com",
+    "img": "",
+    "quality": "Unknown",
+    "language": "en",
+    "active": true
+  },
+  {
+    "name": "Brionnais TV (720p)",
+    "type": "Uncategorized",
+    "url": "https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8?checkedby:iptvcat.com",
+    "img": "",
+    "quality": "Unknown",
+    "language": "en",
+    "active": true
+  },
+  {
     "name": "Noovo Cinéma (1080p)",
     "type": "Uncategorized",
     "url": "https://dk4ogs46bjxcw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xr1ct045l70mz/Noovo_Cinema.m3u8?checkedby:iptvcat.com",
     "img": "",
     "quality": "Unknown",
     "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "TVA [Geo-blocked]",
+    "type": "Uncategorized",
+    "url": "https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8?checkedby:iptvcat.com",
+    "img": "",
+    "quality": "Unknown",
+    "language": "en",
     "active": true
   },
   {
@@ -2925,15 +2817,6 @@
     "active": true
   },
   {
-    "name": "TVA [Geo-blocked]",
-    "type": "Uncategorized",
-    "url": "https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8?checkedby:iptvcat.com",
-    "img": "",
-    "quality": "Unknown",
-    "language": "en",
-    "active": true
-  },
-  {
     "name": "TV7 Colmar",
     "type": "Uncategorized",
     "url": "http://tv7.hdr-tv.com/live/tv7/livestream/playlist.m3u8?checkedby:iptvcat.com",
@@ -2943,55 +2826,10 @@
     "active": true
   },
   {
-    "name": "Kids & Family\", Beyblade [Geo-blocked]",
-    "type": "Anime & Gaming, Kids & Family",
-    "url": "https://jmp2.uk/plex-6430aa45fc3be5947780904e-66fd31f4216b603e031725f4.m3u8",
-    "img": "https://provider-static.plex.tv/epg/cms/production/6ee4322f-44c1-4e25-b865-75da31a1d0c7/Plex_Beyblade_Color_Logo.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Kids & Family\", Yu-Gi-Oh! [Geo-blocked]",
-    "type": "Anime & Gaming, Kids & Family",
-    "url": "https://jmp2.uk/plex-6430aa45fc3be5947780904e-64b1d8d67d4037206787f380.m3u8",
-    "img": "https://provider-static.plex.tv/epg/cms/production/38c0d80f-6557-4fba-a6f8-ba57d681b512/Wurl_Yu-Gi-Oh_Channel_Logo_light_Astridrdx.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "COPS [Geo-blocked]",
-    "type": "Hit TV",
-    "url": "https://jmp2.uk/plex-6430aa45fc3be5947780904e-6ab2a4694d0a0fea9531956d.m3u8",
-    "img": "https://provider-static.plex.tv/epg/cms/production/f1af9d4c-c575-445e-93c1-17dcb5b82883/Cops_channel_logo_white_1500x1000RDX.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Crime Scene TV [Geo-blocked]",
-    "type": "True Crime",
-    "url": "https://jmp2.uk/plex-6430aa45fc3be5947780904e-685f150c593aba51f211823f.m3u8",
-    "img": "https://provider-static.plex.tv/epg/cms/production/d5f7971e-9d1c-4084-a9b9-5f5e3d40c9d5/crime_scene_tv_white.png",
-    "quality": "Unknown",
-    "language": "en",
-    "active": true
-  },
-  {
-    "name": "JAIL [Geo-blocked]",
-    "type": "True Crime",
-    "url": "https://jmp2.uk/plex-6430aa45fc3be5947780904e-6ab5681e177d989ab41dfd4d.m3u8",
-    "img": "https://provider-static.plex.tv/epg/cms/production/1c956b18-3efb-4cb4-9131-f89fc43c8344/Jail_channel_logo_4c_1500x1000RDX.png",
-    "quality": "Unknown",
-    "language": "unknown",
-    "active": true
-  },
-  {
-    "name": "Dr. Phil",
+    "name": "Nosey",
     "type": "Daytime TV",
-    "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-66e4cbef38de9754b6b13e90.m3u8?X-Plex-Token=WkasJexoCKqpsi-Cwvbm",
-    "img": "https://provider-static.plex.tv/epg/cms/production/4bb7ff60-6011-4afa-aa7f-70e38e6f4dcf/Plex_BODP_logoWHT_BLUE_1500x1000.png",
+    "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-5f0ff262d71dcb00449ec015.m3u8?X-Plex-Token=fXtHY37sN738sB91AjNg",
+    "img": "https://provider-static.plex.tv/epg/cms/production/cd9c928b-8bf5-408f-b640-a6d1b97a6a69/nosey_green.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
@@ -3006,10 +2844,46 @@
     "active": true
   },
   {
-    "name": "Hot Ones",
-    "type": "Daytime TV",
-    "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6582a1316b91be4547aa153c.m3u8?X-Plex-Token=WkasJexoCKqpsi-Cwvbm",
-    "img": "https://provider-static.plex.tv/epg/cms/production/5f489abb-a71e-425f-b276-16d6614f6601/FilmRiseHotOnes_Logo_Color.png",
+    "name": "FilmRise Binge Watch [Geo-blocked]",
+    "type": "Drama TV",
+    "url": "https://jmp2.uk/plex-6430aa45fc3be5947780904e-65e9d0ad8fe4ef7053c3c871.m3u8",
+    "img": "https://provider-static.plex.tv/epg/cms/production/87c21306-6c50-40f1-bd4d-6f8c3f22c02a/FilmRise_BingeWatch_1500x1000_logo_light.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "FilmRise Série Populaire [Geo-blocked]",
+    "type": "Drama TV",
+    "url": "https://jmp2.uk/plex-6430aa45fc3be5947780904e-65e9d0ad8fe4ef7053c3c870.m3u8",
+    "img": "https://provider-static.plex.tv/epg/cms/production/cc0951e8-548c-48ef-afcd-82d7eca657c0/Plex_FilmRise_S__ries_Color_Logo.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "Journy [Geo-blocked]",
+    "type": "Nature & Travel",
+    "url": "https://jmp2.uk/plex-6430aa45fc3be5947780904e-60a9d105d162b9002d05a60c.m3u8",
+    "img": "https://provider-static.plex.tv/epg/cms/production/cd5391da-8949-47b8-8d27-97c9b426ada0/US_STVP_JOURNY_Logo_1248x400_Colour_ForDarkBG_Primary_-_Brett_ShawRDX.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "Stingray Holidayscapes",
+    "type": "Nature & Travel",
+    "url": "https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-654eb862dde2222e8ba551f1.m3u8?X-Plex-Token=fXtHY37sN738sB91AjNg",
+    "img": "https://provider-static.plex.tv/epg/cms/production/eca05bbe-1f4b-4df9-b588-a6e84efe5253/15723_SHS_Holidays2026_Plex_Logos_1500x1000_V01_DarkBackground.png",
+    "quality": "Unknown",
+    "language": "unknown",
+    "active": true
+  },
+  {
+    "name": "True Crime\", Enquêtes de Choc [Geo-blocked]",
+    "type": "Hit TV, True Crime",
+    "url": "https://jmp2.uk/plex-6430aa45fc3be5947780904e-63ae180c6d1144b79ce121d7.m3u8",
+    "img": "https://provider-static.plex.tv/epg/cms/production/2d7399f7-4231-411f-889f-8e126430f0e8/ENQUETES_DE_CHOC_LOGO_-_richard_maroko.png",
     "quality": "Unknown",
     "language": "unknown",
     "active": true
